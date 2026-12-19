@@ -1,0 +1,9 @@
+{
+  "name": "techenergyboard",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "refresh": "node scripts/refresh-market.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

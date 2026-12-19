@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A 股市场总览，查看科技与能源个股行情、指数走势和新股观察。">
+  <title>市场总览 | 中国科技与能源行情</title>
+  <link rel="stylesheet" href="./styles.css">
+  <!-- closing-snapshot -->
+  <script type="module" src="./market.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="中国科技与能源行情首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>中国科技与能源行情</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./" aria-current="page">市场总览</a>
+        <a href="./ipo/">新股观察</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="page-heading">
+      <div>
+        <h1>A 股市场总览</h1>
+        <p>主要指数、科技与能源板块，以及代表个股</p>
+      </div>
+      <div class="snapshot-date">
+        <time id="snapshot-date">载入收盘日期</time>
+        <span id="snapshot-status" role="status">正在读取收盘行情</span>
+      </div>
+    </div>
+
+    <section class="live-strip" aria-label="可更新的指数报价">
+      <div class="live-strip-title">
+        <strong>指数报价</strong><span>TradingView 行情</span>
+      </div>
+      <div class="tape-host" id="ticker-widget">
+        <p class="widget-loading">正在连接行情源</p>
+      </div>
+    </section>
+
+    <section class="index-grid" id="index-cards" aria-label="A 股主要指数收盘"></section>
+
+    <div class="dashboard-grid">
+      <section class="panel market-chart-panel" id="market-chart" aria-labelledby="market-chart-title">
+        <div class="panel-heading">
+          <div>
+            <h2 id="market-chart-title" aria-live="polite">市场指数走势</h2>
+            <p class="subtle" id="trend-description">近 5 个交易日</p>
+          </div>
+          <div class="heading-controls">
+            <button type="button" class="secondary-button" id="reset-market" hidden>回到指数</button>
+            <div class="segmented" role="group" aria-label="图表模式">
+              <button type="button" data-view="close" aria-pressed="true">近 5 日复盘</button>
+              <button type="button" data-view="live" aria-pressed="false">行情图表</button>
+            </div>
+          </div>
+        </div>
+        <div id="closing-chart" class="chart-root">
+          <div class="chart-plot">
+            <canvas role="img"></canvas>
+            <div class="chart-tooltip" aria-hidden="true" hidden></div>
+          </div>
+          <div class="chart-legend"></div>
+          <p class="chart-reading" id="trend-reading"></p>
+          <details class="chart-records">
+            <summary>查看图中数值</summary>
+            <div class="table-wrap"></div>
+          </details>
+          <div class="source-row" id="chart-source" aria-label="图表数据来源"></div>
+        </div>
+        <div id="live-chart" class="live-chart" hidden>
+          <div id="chart-widget" class="chart-widget">
+            <p class="widget-loading">正在连接行情源</p>
+          </div>
+          <p class="subtle">TradingView 提供沪深日终数据。可在图表中搜索股票并查看日 K。</p>
+        </div>
+      </section>
+
+      <aside class="market-side" aria-label="板块走势与港股参考">
+        <section class="panel market-brief">
+          <div class="panel-heading">
+            <h2>板块表现</h2>
+            <span class="subtle" id="sector-date"></span>
+          </div>
+          <div id="sector-list" class="sector-list"></div>
+          <div class="market-note">
+            <strong>当天怎么走</strong>
+            <p id="market-brief"></p>
+          </div>
+        </section>
+        <section class="panel hk-panel">
+          <div class="panel-heading">
+            <h2>港股对照</h2>
+            <span class="subtle" id="hk-date"></span>
+          </div>
+          <div id="hk-indices" class="hk-indices"></div>
+        </section>
+      </aside>
+    </div>
+
+    <section class="panel stock-panel" aria-labelledby="stock-panel-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="stock-panel-title">代表个股行情</h2>
+          <p class="subtle" id="stock-date"></p>
+        </div>
+        <div class="heading-controls">
+          <div class="segmented" role="group" aria-label="个股板块筛选">
+            <button type="button" data-sector="全部" aria-pressed="true">全部</button>
+            <button type="button" data-sector="科技" aria-pressed="false">科技</button>
+            <button type="button" data-sector="能源" aria-pressed="false">能源</button>
+          </div>
+          <label class="stock-search">
+            <span aria-hidden="true" class="search-mark"></span>
+            <input id="stock-search" type="search" placeholder="查名称或股票代码" aria-label="搜索代表个股" autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <div class="table-wrap quotes-wrap">
+        <table class="quote-table">
+          <thead><tr><th scope="col">股票</th><th scope="col">行业</th><th scope="col">收盘价（元）</th><th scope="col">当日涨跌</th></tr></thead>
+          <tbody id="stock-rows"></tbody>
+        </table>
+      </div>
+      <p class="stock-empty" id="stock-empty" aria-live="polite" hidden>当前列表中没有匹配项。<button id="live-search" type="button" class="text-button">在行情图表中查询更多股票</button></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>收盘日期以北京时间为准。涨跌幅按相邻收盘价计算。</span>
+      <div class="source-row">
+        <a href="https://ashareapi.com/docs/endpoints/quote/" target="_blank" rel="noopener noreferrer">收盘行情来源</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

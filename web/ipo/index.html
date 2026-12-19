@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="查看中国科技与能源相关新股的上市表现、增长条件、财报与发行公告。">
+  <title>新股观察 | 中国科技与能源行情</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script type="module" src="../ipo.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="中国科技与能源行情首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>中国科技与能源行情</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../">市场总览</a>
+        <a href="./" aria-current="page">新股观察</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="page-heading">
+      <div>
+        <h1>新股观察</h1>
+        <p>近 30 天上市的科技与能源相关案例 · 选择一只股票查看详情</p>
+      </div>
+      <div class="snapshot-date">
+        <time datetime="2026-12-11">2026 年 12 月 11 日</time>
+        <span>收盘快照 · 北京时间</span>
+      </div>
+    </div>
+
+    <section class="case-grid" id="case-list" aria-label="选择新股案例"></section>
+
+    <article class="panel ipo-detail" aria-labelledby="ipo-name">
+      <div class="panel-heading ipo-heading">
+        <div>
+          <h2 id="ipo-name" aria-live="polite"></h2>
+          <p class="subtle" id="ipo-meta"></p>
+        </div>
+        <div class="ipo-current">
+          <div><span class="subtle">最新收盘价</span><strong id="ipo-close"></strong></div>
+          <div><span class="subtle">当日涨跌</span><strong id="ipo-change"></strong></div>
+        </div>
+      </div>
+
+      <div class="ipo-body">
+        <section class="ipo-chart-pane" aria-labelledby="ipo-chart-title">
+          <div class="panel-heading chart-heading">
+            <div>
+              <h3 id="ipo-chart-title">上市以来走势</h3>
+              <p class="subtle" id="ipo-range">每日收盘价（元）</p>
+            </div>
+            <div class="segmented" id="ipo-periods" role="group" aria-label="个股图表时间范围">
+              <button type="button" data-period="all" aria-pressed="true">上市以来</button>
+              <button type="button" data-period="recent" aria-pressed="false">近 5 日</button>
+            </div>
+          </div>
+          <div class="chart-root" id="ipo-chart">
+            <div class="chart-plot">
+              <canvas role="img"></canvas>
+              <div class="chart-tooltip" aria-hidden="true" hidden></div>
+            </div>
+            <div class="chart-legend"></div>
+            <details class="chart-records">
+              <summary>查看每日收盘价</summary>
+              <div class="table-wrap"></div>
+            </details>
+          </div>
+          <dl class="ipo-baselines">
+            <div><dt>发行价</dt><dd id="ipo-issue"></dd></div>
+            <div><dt>首日收盘价</dt><dd id="ipo-debut"></dd></div>
+            <div><dt>较首日收盘</dt><dd id="ipo-since"></dd></div>
+          </dl>
+          <p class="chart-explainer">发行价是新股首次公开发售的价格。走势图从上市首个交易日的收盘价起画。</p>
+        </section>
+
+        <section class="ipo-reading" aria-label="新股解读">
+          <div class="reading-item"><h3>公司靠什么赚钱</h3><p id="ipo-business"></p></div>
+          <div class="reading-item"><h3>股价最近怎么走</h3><p id="ipo-trend"></p></div>
+          <div class="reading-item"><h3>上涨需要什么条件</h3><p id="ipo-upside"></p></div>
+          <div class="reading-item"><h3>接下来重点看什么</h3><p id="ipo-watch"></p></div>
+          <details class="scenario">
+            <summary>试算股价高出 25% 需要什么</summary>
+            <p>假设将来每股赚的钱多 25%，市场愿意为每元利润付的钱维持原水平，股价对应也高 25%。如果市场为每元利润付的价格同时少 20%，两项变化会抵消。25% 是试算条件。</p>
+          </details>
+        </section>
+      </div>
+
+      <div class="ipo-sources">
+        <h3>公告和行情原文</h3>
+        <div class="source-row" id="ipo-sources"></div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>案例截至 2026 年 12 月 11 日收盘</span><a href="../">返回市场总览</a></div>
+  </footer>
+</body>
+</html>
