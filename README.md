@@ -4,7 +4,7 @@
 
 ## 本地预览
 
-安装 Node.js 24，在项目目录执行以下命令。
+安装 Node.js 24 与 curl，在项目目录执行以下命令。
 
 ```bash
 npm run refresh

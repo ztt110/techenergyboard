@@ -1,4 +1,5 @@
 import {hongKong, indices, stocks} from "../web/market-data.js";
+import {fetchQuoteJson} from "./quote-request.mjs";
 
 const marketDataApi = "https://api.ashareapi.com/v1/quote";
 const datePattern = /^\d{4}-\d{2}-\d{2}$/;
@@ -108,12 +109,7 @@ export function buildSnapshot(documents, latestDate, updatedAt) {
 async function fetchMarketGroup(symbols) {
   const url = new URL(marketDataApi);
   url.searchParams.set("code", symbols.join(","));
-  const response = await fetch(url, {
-    headers: {Accept: "application/json"},
-    signal: AbortSignal.timeout(6000)
-  });
-  if (!response.ok) throw new Error("Quote source returned HTTP " + response.status);
-  const result = await response.json();
+  const result = await fetchQuoteJson(url, 12);
   if (!result.ok || result.stale || result.degraded || !Array.isArray(result.data)) {
     throw new Error("Quote source did not return fresh daily records");
   }

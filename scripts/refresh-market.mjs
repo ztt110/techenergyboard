@@ -1,5 +1,6 @@
 import {readFile, rename, writeFile} from "node:fs/promises";
 import {fetchSnapshot, latestEligibleDate} from "./snapshot.mjs";
+import {fetchQuoteJson} from "./quote-request.mjs";
 
 const currentFile = new URL("../data/market.json", import.meta.url);
 const pendingFile = new URL("../data/market.json.tmp", import.meta.url);
@@ -24,12 +25,7 @@ function accepted(snapshot) {
 }
 
 async function fromReserve() {
-  const response = await fetch(reserveApi, {
-    headers: {Accept: "application/json"},
-    signal: AbortSignal.timeout(12000)
-  });
-  if (!response.ok) throw new Error("备用行情接口 HTTP " + response.status);
-  const market = await response.json();
+  const market = await fetchQuoteJson(reserveApi, 12);
   if (!accepted(market.snapshot)) throw new Error("备用行情日期或结构无法核对");
   return market.snapshot;
 }
