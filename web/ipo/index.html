@@ -6,6 +6,7 @@
   <meta name="description" content="查看中国科技与能源相关新股的上市表现、增长条件、财报与发行公告。">
   <title>新股观察 | 中国科技与能源行情</title>
   <link rel="stylesheet" href="../styles.css">
+  <!-- ipo-snapshot -->
   <script type="module" src="../ipo.js"></script>
 </head>
 <body>
@@ -26,13 +27,29 @@
     <div class="page-heading">
       <div>
         <h1>新股观察</h1>
-        <p>近 30 天上市的科技与能源相关案例 · 选择一只股票查看详情</p>
+        <p>重点跟踪近 30 天上市的科技、能源新股 · 无更优候选则保留原名单</p>
       </div>
       <div class="snapshot-date">
-        <time datetime="2026-12-11">2026 年 12 月 11 日</time>
-        <span>收盘快照 · 北京时间</span>
+        <time id="ipo-check-date">正在读取评估日期</time>
+        <span id="ipo-check-status" role="status">正在核对新股与行情</span>
       </div>
     </div>
+
+    <section class="panel evaluation-panel" aria-labelledby="evaluation-title">
+      <div class="panel-heading"><div><h2 id="evaluation-title">本次名单评估</h2><p class="subtle" id="ipo-coverage"></p></div><strong class="status-tag" id="ipo-decision"></strong></div>
+      <p class="evaluation-summary" id="ipo-result"></p>
+      <details class="evaluation-rules"><summary>入选、更换及保留规则</summary>
+        <p>候选来自沪、深、京上市日历，重点关注近 30 天内、主营业务涉及科技或能源相关产业的公司。已申购未上市的公司仅列入提前观察。</p>
+        <p>只有主营业务、发行市盈率、发行时行业市盈率及至少 5 个有效收盘日的信息可核实，才计算观察优先级。该分数由行业及资料基础 25 分、上市时间 15 分、估值相对水平 60 分构成；估值按发行市盈率和最新股价试算，与发行时同行市盈率比较，并非实时估值或收益预测。</p>
+        <p>新候选达到 65 分、估算的相对估值不超过 2.5 倍，且比现有最低分高至少 15 分，才替换一个案例；缺少可比数据时保留。日涨跌不直接决定去留，超过 30 天也不自动删除。每天最多替换一次。不构成买入建议。</p>
+        <div class="source-row"><a href="https://data.eastmoney.com/xg/xg/default.html" target="_blank" rel="noopener noreferrer">东方财富新股日历</a><a href="https://ashareapi.com/docs/endpoints/quote/" target="_blank" rel="noopener noreferrer">收盘行情接口</a></div>
+      </details>
+      <div class="evaluation-grid">
+        <div><h3>近期候选</h3><div id="ipo-candidates" class="candidate-list"></div></div>
+        <div><h3>即将上市 / 申购</h3><div id="ipo-upcoming" class="candidate-list"></div></div>
+      </div>
+      <details class="evaluation-rules"><summary>名单变动记录</summary><div id="ipo-history" class="candidate-list"></div></details>
+    </section>
 
     <section class="case-grid" id="case-list" aria-label="选择新股案例"></section>
 
@@ -43,7 +60,7 @@
           <p class="subtle" id="ipo-meta"></p>
         </div>
         <div class="ipo-current">
-          <div><span class="subtle">最新收盘价</span><strong id="ipo-close"></strong></div>
+          <div><span class="subtle" id="ipo-quote-date">最新可用收盘价</span><strong id="ipo-close"></strong></div>
           <div><span class="subtle">当日涨跌</span><strong id="ipo-change"></strong></div>
         </div>
       </div>
@@ -82,8 +99,9 @@
         <section class="ipo-reading" aria-label="新股解读">
           <div class="reading-item"><h3>公司靠什么赚钱</h3><p id="ipo-business"></p></div>
           <div class="reading-item"><h3>股价最近怎么走</h3><p id="ipo-trend"></p></div>
-          <div class="reading-item"><h3>上涨需要什么条件</h3><p id="ipo-upside"></p></div>
-          <div class="reading-item"><h3>接下来重点看什么</h3><p id="ipo-watch"></p></div>
+          <div class="reading-item"><h3>增长需要什么条件（资料参考）</h3><p id="ipo-upside"></p></div>
+          <div class="reading-item"><h3>风险及后续观察</h3><p id="ipo-watch"></p></div>
+          <div class="reading-item"><h3>本次评估理由</h3><p id="ipo-assessment"></p></div>
           <details class="scenario">
             <summary>试算股价高出 25% 需要什么</summary>
             <p>假设将来每股赚的钱多 25%，市场愿意为每元利润付的钱维持原水平，股价对应也高 25%。如果市场为每元利润付的价格同时少 20%，两项变化会抵消。25% 是试算条件。</p>
@@ -98,7 +116,7 @@
     </article>
   </main>
   <footer class="site-footer">
-    <div class="footer-inner"><span>案例截至 2026 年 12 月 11 日收盘</span><a href="../">返回市场总览</a></div>
+    <div class="footer-inner"><span id="ipo-footer">各公司行情日期以实际可用数据为准；观察名单不代表投资评级。</span><a href="../">返回市场总览</a></div>
   </footer>
 </body>
 </html>

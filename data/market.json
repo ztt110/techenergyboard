@@ -1,69 +1,70 @@
 {
   "snapshot": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "dates": [
-      "2026-12-14",
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
-    "updatedAt": "2026-12-19T06:03:44.737Z",
+    "updatedAt": "2026-12-21T10:26:09.276Z",
+    "breadth": null,
     "indices": [
       {
         "name": "上证指数",
         "code": "000001",
         "symbol": "SSE:000001",
-        "close": 3619.74,
-        "change": 0.10232187697039041,
+        "close": 3624.26,
+        "change": 0.12487084707741847,
         "values": [
-          3632.59,
           3627.56,
           3622.14,
           3616.04,
-          3619.74
+          3619.74,
+          3624.26
         ]
       },
       {
         "name": "深证成指",
         "code": "399001",
         "symbol": "SZSE:399001",
-        "close": 10722.55,
-        "change": -0.8386023417609745,
+        "close": 10833.03,
+        "change": 1.030351921884276,
         "values": [
-          10748.88,
           10771.87,
           10806.19,
           10813.23,
-          10722.55
+          10722.55,
+          10833.03
         ]
       },
       {
         "name": "创业板指",
         "code": "399006",
         "symbol": "SZSE:399006",
-        "close": 2338.39,
-        "change": -1.1865774761564696,
+        "close": 2365.32,
+        "change": 1.1516470734137751,
         "values": [
-          2322.64,
           2329.16,
           2359.21,
           2366.47,
-          2338.39
+          2338.39,
+          2365.32
         ]
       },
       {
         "name": "科创50",
         "code": "000688",
         "symbol": "SSE:000688",
-        "close": 1343.9,
-        "change": 0.2820642927499284,
+        "close": 1329.98,
+        "change": -1.0357913535233298,
         "values": [
-          1333.12,
           1343.8,
           1343.79,
           1340.12,
-          1343.9
+          1343.9,
+          1329.98
         ]
       }
     ],
@@ -75,14 +76,14 @@
         "group": "科技",
         "field": "晶圆代工",
         "source": "https://cn.investing.com/equities/semiconductor-manufacturing-intl-co-historical-data",
-        "close": 120.15,
-        "change": 0.7547169811320753,
+        "close": 117.25,
+        "change": -2.41364960466085,
         "values": [
-          120.75,
           121.16,
           119.72,
           119.25,
-          120.15
+          120.15,
+          117.25
         ]
       },
       {
@@ -92,14 +93,14 @@
         "group": "科技",
         "field": "AI 芯片",
         "source": "https://cn.investing.com/equities/cambricon-technologies-corp-ltd-historical-data",
-        "close": 940,
-        "change": -0.743368812299372,
+        "close": 916.45,
+        "change": -2.5053191489361692,
         "values": [
-          973.77,
           986,
           949.5,
           947.04,
-          940
+          940,
+          916.45
         ]
       },
       {
@@ -109,14 +110,14 @@
         "group": "科技",
         "field": "光通信设备",
         "source": "https://cn.investing.com/equities/shandong-zhongji-electrical-historical-data",
-        "close": 452,
-        "change": -1.3078888185331539,
+        "close": 445.58,
+        "change": -1.4203539823008926,
         "values": [
-          418.63,
           418.18,
           445,
           457.99,
-          452
+          452,
+          445.58
         ]
       },
       {
@@ -126,14 +127,14 @@
         "group": "能源",
         "field": "煤炭",
         "source": "https://cn.investing.com/equities/china-shenhua-historical-data",
-        "close": 50.99,
-        "change": 1.5737051792828582,
+        "close": 50.15,
+        "change": -1.6473818395763895,
         "values": [
-          49.62,
           49.91,
           50.36,
           50.2,
-          50.99
+          50.99,
+          50.15
         ]
       },
       {
@@ -143,14 +144,14 @@
         "group": "能源",
         "field": "油气",
         "source": "https://cn.investing.com/equities/petrochina-ss-historical-data",
-        "close": 12.33,
-        "change": 1.900826446281001,
+        "close": 12.29,
+        "change": -0.32441200324412334,
         "values": [
-          11.9,
           12.09,
           12.11,
           12.1,
-          12.33
+          12.33,
+          12.29
         ]
       },
       {
@@ -160,14 +161,14 @@
         "group": "能源",
         "field": "水电",
         "source": "https://cn.investing.com/equities/yangtze-power-historical-data",
-        "close": 30.44,
-        "change": 0.23049061573920948,
+        "close": 30.07,
+        "change": -1.2155059132720192,
         "values": [
-          30.6,
           30.62,
           30.67,
           30.37,
-          30.44
+          30.44,
+          30.07
         ]
       },
       {
@@ -177,14 +178,14 @@
         "group": "能源",
         "field": "动力电池",
         "source": "https://cn.investing.com/equities/amperex-tech-a-historical-data",
-        "close": 205.3,
-        "change": -0.6917235040874492,
+        "close": 208.8,
+        "change": 1.7048222113979605,
         "values": [
-          207.84,
           205.3,
           206.16,
           206.73,
-          205.3
+          205.3,
+          208.8
         ]
       }
     ],
@@ -193,41 +194,608 @@
         "name": "半导体",
         "note": "国证芯片",
         "source": "https://www.cnindex.com.cn/html2pdf/preview/jj_980017.pdf",
-        "close": 12953.14,
-        "change": 0.15696475020181566
+        "close": 12795.17,
+        "change": -1.2195498543210337
       },
       {
         "name": "煤炭",
         "note": "中证煤炭",
         "source": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=399998",
-        "close": 2298.91,
-        "change": 0.22932879907568982
+        "close": 2283.74,
+        "change": -0.6598779421551959
       },
       {
         "name": "新能源",
         "note": "中证新能",
         "source": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=399808",
-        "close": 1760.13,
-        "change": -1.2062055881725486
+        "close": 1789.21,
+        "change": 1.652150693414689
       }
     ],
     "hongKong": [
       {
         "name": "恒生指数",
         "symbol": "HSI:HSI",
-        "close": 22006.64,
-        "change": 0.6124995256637566
+        "close": 22214.8,
+        "change": 0.9458963294714628
       },
       {
         "name": "恒生科技",
         "symbol": "HSI:HSTECH",
-        "close": 3552.74,
-        "change": -0.034609183532785526
+        "close": 3642.78,
+        "change": 2.5343819136778967
       }
     ],
-    "hkDate": "2026-12-18",
-    "complete": true
+    "hkDate": "2026-12-21",
+    "complete": true,
+    "overview": {
+      "date": "2026-12-21",
+      "updatedAt": "2026-12-21T10:29:00.000Z",
+      "checkedFor": "2026-12-21",
+      "industries": [
+        {
+          "name": "计算机",
+          "code": "BK1207",
+          "change": 5.35,
+          "amount": 148923028753,
+          "up": 350,
+          "down": 9,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK1207.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "传媒",
+          "code": "BK0486",
+          "change": 4.26,
+          "amount": 47619726711,
+          "up": 122,
+          "down": 7,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK0486.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "国防军工",
+          "code": "BK1204",
+          "change": 3.98,
+          "amount": 38194704117,
+          "up": 134,
+          "down": 6,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1204.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "通信",
+          "code": "BK1215",
+          "change": 2.74,
+          "amount": 88303600409,
+          "up": 119,
+          "down": 16,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1215.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "汽车",
+          "code": "BK1211",
+          "change": 2.66,
+          "amount": 66500820628,
+          "up": 314,
+          "down": 18,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1211.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "机械设备",
+          "code": "BK1205",
+          "change": 2.31,
+          "amount": 120652064098,
+          "up": 574,
+          "down": 54,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK1205.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "医药生物",
+          "code": "BK1216",
+          "change": 2.27,
+          "amount": 84141533989,
+          "up": 446,
+          "down": 56,
+          "flat": 12,
+          "source": "https://quote.eastmoney.com/bk/90.BK1216.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "建筑装饰",
+          "code": "BK1209",
+          "change": 2.14,
+          "amount": 16500371145,
+          "up": 118,
+          "down": 19,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK1209.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "家用电器",
+          "code": "BK0456",
+          "change": 2.09,
+          "amount": 28175100764,
+          "up": 85,
+          "down": 18,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK0456.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "综合",
+          "code": "BK1217",
+          "change": 1.98,
+          "amount": 1412461898,
+          "up": 21,
+          "down": 0,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK1217.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "电力设备",
+          "code": "BK1200",
+          "change": 1.97,
+          "amount": 85458383467,
+          "up": 376,
+          "down": 37,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK1200.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "社会服务",
+          "code": "BK1214",
+          "change": 1.85,
+          "amount": 13728141428,
+          "up": 78,
+          "down": 14,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1214.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "基础化工",
+          "code": "BK1206",
+          "change": 1.81,
+          "amount": 52659219163,
+          "up": 407,
+          "down": 47,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1206.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "商贸零售",
+          "code": "BK1213",
+          "change": 1.76,
+          "amount": 14480444783,
+          "up": 97,
+          "down": 8,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1213.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "轻工制造",
+          "code": "BK1212",
+          "change": 1.75,
+          "amount": 16204369979,
+          "up": 142,
+          "down": 27,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1212.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "纺织服饰",
+          "code": "BK0436",
+          "change": 1.65,
+          "amount": 9168687748,
+          "up": 89,
+          "down": 19,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK0436.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "环保",
+          "code": "BK0728",
+          "change": 1.51,
+          "amount": 10787909790,
+          "up": 113,
+          "down": 22,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK0728.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "电子",
+          "code": "BK1201",
+          "change": 1.49,
+          "amount": 288188924905,
+          "up": 416,
+          "down": 101,
+          "flat": 10,
+          "source": "https://quote.eastmoney.com/bk/90.BK1201.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "非银金融",
+          "code": "BK1203",
+          "change": 1.45,
+          "amount": 20191279434,
+          "up": 74,
+          "down": 5,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK1203.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "石油石化",
+          "code": "BK0464",
+          "change": 1.35,
+          "amount": 6924812933,
+          "up": 41,
+          "down": 5,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK0464.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "有色金属",
+          "code": "BK0478",
+          "change": 1.14,
+          "amount": 49902087050,
+          "up": 108,
+          "down": 34,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK0478.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "美容护理",
+          "code": "BK1035",
+          "change": 1.06,
+          "amount": 3229627125,
+          "up": 26,
+          "down": 7,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK1035.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "房地产",
+          "code": "BK1202",
+          "change": 0.98,
+          "amount": 10479586194,
+          "up": 72,
+          "down": 24,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1202.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "建筑材料",
+          "code": "BK1208",
+          "change": 0.94,
+          "amount": 8587433428,
+          "up": 57,
+          "down": 15,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK1208.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "交通运输",
+          "code": "BK1210",
+          "change": 0.8,
+          "amount": 19142810812,
+          "up": 79,
+          "down": 50,
+          "flat": 7,
+          "source": "https://quote.eastmoney.com/bk/90.BK1210.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "钢铁",
+          "code": "BK0479",
+          "change": 0.79,
+          "amount": 4683071572,
+          "up": 32,
+          "down": 8,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK0479.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "农林牧渔",
+          "code": "BK0433",
+          "change": 0.73,
+          "amount": 18608177898,
+          "up": 87,
+          "down": 19,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK0433.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "食品饮料",
+          "code": "BK0438",
+          "change": 0.69,
+          "amount": 26542783540,
+          "up": 89,
+          "down": 40,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK0438.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "公用事业",
+          "code": "BK0427",
+          "change": 0.33,
+          "amount": 32669471839,
+          "up": 75,
+          "down": 58,
+          "flat": 8,
+          "source": "https://quote.eastmoney.com/bk/90.BK0427.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "煤炭",
+          "code": "BK0437",
+          "change": -0.29,
+          "amount": 9097235561,
+          "up": 8,
+          "down": 23,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK0437.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        },
+        {
+          "name": "银行",
+          "code": "BK1283",
+          "change": -0.69,
+          "amount": 27365127637,
+          "up": 7,
+          "down": 32,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1283.html",
+          "updatedAt": "2026-12-21T07:39:57.000Z"
+        }
+      ],
+      "industryCount": 31,
+      "expectedIndustryCount": 31,
+      "industryComplete": true,
+      "breadth": {
+        "up": 4756,
+        "down": 798,
+        "flat": 110,
+        "total": 5664,
+        "amount": 1368522998798,
+        "scope": "东方财富沪深京一级行业分类股票汇总（31类）",
+        "source": "https://quote.eastmoney.com/center/list.html",
+        "date": "2026-12-21"
+      },
+      "distribution": {
+        "date": "2026-12-21",
+        "up": 4714,
+        "down": 777,
+        "flat": 92,
+        "suspended": 8,
+        "limitUp": 92,
+        "limitDown": 19,
+        "total": 5583,
+        "amount": 1359887000000,
+        "delta": 13244000000,
+        "source": "https://ashareapi.com/docs/endpoints/changedist/",
+        "scope": "涨跌分布接口标注的沪深A股",
+        "dateVerified": false,
+        "dateNote": "当期接口未单列交易日期；收盘后取得并与同日完整行业涨跌统计交叉核对"
+      },
+      "previousAmount": null,
+      "source": "https://quote.eastmoney.com/center/list.html",
+      "provenance": "公开行情核对初始快照",
+      "complete": true
+    },
+    "overviewStatus": "current",
+    "overviewCheckedFor": "2026-12-21",
+    "macro": {
+      "snapshot": {
+        "verifiedAt": "2026-12-21T10:42:00Z",
+        "activity": {
+          "period": "2026-11",
+          "release": "2026-12-15",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+          "industry": 4.6,
+          "highTech": 18.3,
+          "retail": 0.5,
+          "exports": 23.4,
+          "trade": 27.8,
+          "investment": -8.9,
+          "property": -22.1,
+          "unemployment": 5.1
+        },
+        "pmi": {
+          "period": "2026-11",
+          "release": "2026-11-30",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+          "value": 49.4,
+          "production": 50.5,
+          "orders": 49.4,
+          "delta": 0.1
+        },
+        "cpi": {
+          "period": "2026-11",
+          "release": "2026-12-09",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+          "value": 0.6,
+          "mom": -0.2
+        },
+        "ppi": {
+          "period": "2026-11",
+          "release": "2026-12-09",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+          "value": 5.3,
+          "mom": -0.3,
+          "input": 8.4,
+          "fuel": 21.8
+        },
+        "gdp": {
+          "period": "2026-Q3",
+          "release": "2026-10-20",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202610/t20261020_1965658.html?jump=true",
+          "value": 4.5,
+          "ytd": 4.6
+        },
+        "energy": {
+          "period": "2026-11",
+          "release": "2026-12-15",
+          "source": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html",
+          "coal": -7.7,
+          "oil": 1.3,
+          "gas": 2.6,
+          "power": 2.5,
+          "wind": 6.4,
+          "solar": 13.4
+        },
+        "lpr": {
+          "release": "2026-12-21",
+          "one": 3,
+          "five": 3.5,
+          "source": "https://www.boc.cn/fimarkets/lilv/fd32/201310/t20131031_2591219.html",
+          "official": "https://www.chinamoney.com.cn/chinese/bklpr/",
+          "previousOne": 3,
+          "previousFive": 3.5
+        },
+        "fed": {
+          "release": "2026-12-09",
+          "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "lower": 4,
+          "upper": 4.25,
+          "direction": "加息",
+          "delta": 0.25
+        },
+        "policy": {
+          "release": "2026-12-10",
+          "source": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_518cfa59344044b3beb6d41c9a716a13.html",
+          "title": "2027 年经济工作部署（中央经济工作会议）",
+          "summary": "会议确定以扩大内需和就业为重点，提出更积极有效的财政政策、适度宽松的货币政策，并支持科技创新、人工智能应用和绿色转型。",
+          "meaning": "财政政策可以通过公共支出和项目带动需求；货币政策可通过融资成本及流动性影响投资。科技与能源转型的实际效益仍需等待支出、订单和企业利润验证，政策表态不能直接等同于股票上涨。"
+        }
+      },
+      "status": "checked",
+      "checkedAt": "2026-12-21T13:52:37.569Z",
+      "checks": {
+        "stats": "已检查官方发布目录",
+        "lpr": "已核对来源",
+        "fed": "已核对来源"
+      },
+      "policyFeed": {
+        "status": "checked",
+        "checkedAt": "2026-12-21T14:57:41.173Z",
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
+        "items": [
+          {
+            "release": "2026-12-21",
+            "title": "郑栅洁主任主持召开民营企业座谈会 围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议",
+            "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261221_1410749.html",
+            "topic": "企业与宏观政策",
+            "meaning": "政策讨论可作为经营环境的观察线索；实际支持措施、融资、投资和企业订单仍需数据验证。"
+          },
+          {
+            "release": "2026-12-18",
+            "title": "国家发展改革委召开长江经济带发展重大项目谋划储备工作部署会",
+            "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261218_1410714.html",
+            "topic": "投资与项目",
+            "meaning": "项目储备或部署不等于已经开工或形成收入；应核对资金、项目进度以及设备和建材订单。"
+          },
+          {
+            "release": "2026-12-17",
+            "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
+            "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261217_1410685.html",
+            "topic": "科技与产业",
+            "meaning": "产业与应用部署可能影响软硬件需求；实际商业订单、投资与盈利是检验影响的依据。"
+          },
+          {
+            "release": "2026-12-11",
+            "title": "坚定信心 奋发进取 高质量做好发展改革工作 以实际行动迎接党的二十一大胜利召开——全国发展和改革工作会议在京召开",
+            "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261211_1410533.html",
+            "topic": "贸易与市场环境",
+            "meaning": "需结合实际政策细则、外贸与价格数据观察企业经营环境，不能仅凭报道预测市场方向。"
+          },
+          {
+            "release": "2026-12-10",
+            "title": "支持澳门全面参与和助力“一带一路”建设第八次联席会议在北京召开",
+            "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410518.html",
+            "topic": "投资与项目",
+            "meaning": "项目储备或部署不等于已经开工或形成收入；应核对资金、项目进度以及设备和建材订单。"
+          }
+        ]
+      }
+    }
   },
   "status": "current",
-  "checkedFor": "2026-12-18"
+  "checkedFor": "2026-12-21",
+  "overviewStatus": "current",
+  "overviewDate": "2026-12-21",
+  "macroStatus": "checked",
+  "macroCheckedAt": "2026-12-21T13:52:37.569Z",
+  "ipoStatus": "current",
+  "ipoCheckedAt": "2026-12-21T14:57:41.173Z",
+  "ipoQuoteDate": "2026-12-21",
+  "dailyCheck": {
+    "checkedAt": "2026-12-21T14:57:41.173Z",
+    "checkedFor": "2026-12-21",
+    "target": "2026-12-21",
+    "calendar": {
+      "year": 2026,
+      "verified": true,
+      "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
+    },
+    "marketDate": "2026-12-21",
+    "marketStatus": "current",
+    "overviewDate": "2026-12-21",
+    "overviewStatus": "current",
+    "industryCount": 31,
+    "macroStatus": "checked",
+    "macroCheckedAt": "2026-12-21T13:52:37.569Z",
+    "macroReleaseDates": {
+      "activity": "2026-12-15",
+      "pmi": "2026-11-30",
+      "cpi": "2026-12-09",
+      "ppi": "2026-12-09",
+      "gdp": "2026-10-20",
+      "energy": "2026-12-15",
+      "lpr": "2026-12-21",
+      "fed": "2026-12-09",
+      "policy": "2026-12-10"
+    },
+    "policyStatus": "checked",
+    "policyCount": 5,
+    "ipoStatus": "current",
+    "ipoCheckedFor": "2026-12-21",
+    "ipoQuoteDate": "2026-12-21",
+    "ipoQuoteCount": 3,
+    "ipoWatchCount": 3,
+    "paths": {
+      "market": "原站当日已核实收盘快照",
+      "overview": "原站公开行情已核实全行业快照",
+      "macro": "经济数据官方来源",
+      "ipo": "直接新股日历和收盘行情"
+    },
+    "issues": [],
+    "allOk": true
+  }
 }

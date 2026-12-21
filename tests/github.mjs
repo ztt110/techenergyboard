@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {parseCalendar} from '../scripts/calendar.mjs';
+import {parsePolicyLinks} from '../scripts/policy-news.mjs';
+import {latestEligibleDate,setOfficialClosures} from '../worker/snapshot.js';
+import {openState} from '../scripts/d1.mjs';
+const h=`2026年休市安排 1月1日（星期四）至1月3日（星期六）休市；2月15日（星期日）至2月23日（星期一）休市；4月4日（星期六）至4月6日（星期一）休市；5月1日（星期五）至5月5日（星期二）休市；6月19日（星期五）至6月21日（星期日）休市；9月25日（星期五）至9月27日（星期日）休市；10月1日（星期四）至10月7日（星期三）休市。相关公告`;
+const holidays=parseCalendar(h,2026);assert(holidays.includes('2026-10-07'));setOfficialClosures(holidays);assert.equal(latestEligibleDate(new Date('2026-10-07T10:00:00Z')),'2026-09-30');assert.equal(latestEligibleDate(new Date('2026-10-08T10:00:00Z')),'2026-10-08');setOfficialClosures([]);
+const news=parsePolicyLinks(`<a href="./202612/t20261221_1410749.html">召开民营企业座谈会 围绕经济工作</a><a href="./202612/t20261222_1410750.html">召开科技创新经济会议</a><a href="https://fake.example/xwdt/xwfb/202612/t20261220_1.html">大型投资项目新闻</a>`, '2026-12-21');assert.equal(news.length,1);assert.equal(news[0].release,'2026-12-21');assert.match(news[0].meaning,/需|仍/);assert.match(news[0].source,/www.ndrc.gov.cn/);
+const state=openState({snapshot:{}},null);await state.prepare("INSERT INTO ipo_snapshot (id,payload,status) VALUES (1,?,?)").bind('{"stocks":[]}','current').run();assert.equal((await state.prepare('SELECT * FROM ipo_snapshot WHERE id=1').first()).status,'current');state.close();
+console.log('Passed: SSE closure calendar, date-valid official news links, reusable state adapter');

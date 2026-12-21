@@ -1,3 +1,5 @@
+import {marketReading} from "./analysis.js";
+import {renderMacro} from "./macro-analysis.js";
 import {changeBetween, createChart, element, markDirection, mountMarketWidget, pct, price, renderSources, sourceLink} from "./view.js";
 
 const marketSource = ["收盘行情数据", "https://ashareapi.com/docs/endpoints/quote/"];
@@ -63,6 +65,31 @@ function renderStatus(status) {
 }
 
 function renderOverview() {
+  const reading=marketReading(market);
+  const ov=market.overview;
+  const statusText={current:"全行业收盘已核对",partial:"行业数据不完整",waiting:"等待同日行业数据",updating:"正在核对行业数据",unavailable:"全市场统计暂不可用"}[market.overviewStatus]||"全市场统计待核实";
+  for(const [id,value] of Object.entries({
+    "analysis-date":dateLabel(market.date,true)+" 指数收盘 · "+statusText+(ov?.date?" · 行业数据 "+ov.date+" · "+(ov.provenance||"实际行情"):""),
+    "analysis-state":reading.label,"analysis-today":reading.today,"analysis-explain":reading.explanation,
+    "analysis-activity":reading.activity,"analysis-rotation":reading.rotation,"analysis-sectors":reading.relative,"analysis-trend":reading.period,"analysis-next":reading.next
+  }))document.getElementById(id).textContent=value;
+  const b=reading.broad;
+  const formatNum=v=>Number.isFinite(v)?v.toLocaleString("zh-CN",{maximumFractionDigits:2}):"—";
+  for(const [id,v] of Object.entries({"breadth-up":b?.up,"breadth-down":b?.down,"breadth-flat":b?.flat,"breadth-amount":Number.isFinite(b?.amount)?b.amount/1e8:null}))document.getElementById(id).textContent=formatNum(v);
+  document.getElementById("breadth-bar").hidden=!b||!b.total;
+  for(const [id,v] of Object.entries({"breadth-rise":b?.up,"breadth-even":b?.flat,"breadth-fall":b?.down}))document.getElementById(id).style.width=b?.total?100*v/b.total+"%":"0";
+  document.getElementById("breadth-scope").textContent=b?b.scope+" · 共 "+formatNum(b.total)+" 只有涨跌记录 · 统计日期 "+b.date:"同日全市场汇总未取得；不使用代表个股填充。";
+  const rank=reading.rank;
+  document.getElementById("industry-coverage").textContent=rank.length?"统计日期："+market.date+" · 覆盖 "+rank.length+"/31 个一级行业，按涨跌幅从高到低排序。":"完整行业排名待核实（最近收到 "+reading.industryCount+"/31 项），不展示不完整榜单。";
+  document.getElementById("industry-ranking").replaceChildren(...rank.map(s=>{
+    const row=element("tr");
+    const a=sourceLink(s.name,s.source);
+    row.insertCell().append(a);
+    row.insertCell().append(changeCell(s.change));
+    row.insertCell().textContent=formatNum(s.up)+" / "+formatNum(s.down);
+    row.insertCell().textContent=formatNum(Number.isFinite(s.amount)?s.amount/1e8:null);
+    return row;
+  }));
   const date = document.getElementById("snapshot-date");
   date.dateTime = market.date;
   date.textContent = dateLabel(market.date, true);
@@ -216,6 +243,19 @@ document.getElementById("live-search").addEventListener("click", () => {
   revealChart();
 });
 
+
+function renderDailyCheck(report){
+  const box=document.getElementById("daily-update");if(!box)return;
+  if(!report){box.hidden=false;box.textContent="暂无 GitHub 每日检查记录，请查看 Actions 中的执行状态。";return;}
+  const now=new Date(),dayFmt=new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Shanghai"}),today=dayFmt.format(now),timeFmt=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Shanghai",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  const missed=report.checkedFor<today&&timeFmt.format(now)>="17:15";
+  box.hidden=false;box.classList.toggle("daily-warning",missed||!report.allOk);
+  const title=element("strong",missed?"今日例行核查尚未发布":report.allOk?"每日数据核查已完成":"本次核查存在未更新模块");
+  const d=element("p","最近检查（北京时间）："+new Date(report.checkedAt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai"})+" · 收盘目标日："+report.target+" · 收盘数据："+report.marketDate+" · 行业数据："+report.overviewDate);
+  const modules=element("p",report.allOk&&!missed?"全市场、宏观与新股核对均通过；经济指标保留原始发布日期。":(report.issues?.join("；")||"今日调度结果仍待确认。"));
+  box.replaceChildren(title,d,modules,sourceLink("查看 GitHub Actions 执行记录","https://github.com/ztt110/techenergyboard/actions"));
+}
+
 async function checkForNewClose() {
   if (checking || document.hidden) return;
   checking = true;
@@ -224,13 +264,15 @@ async function checkForNewClose() {
     if (!response.ok) throw new Error("Market snapshot unavailable");
     const result = await response.json();
     if (result.snapshot.date < market.date) return;
-    if (result.snapshot.updatedAt !== market.updatedAt) {
+    if (result.snapshot.updatedAt !== market.updatedAt || result.snapshot.overview?.updatedAt !== market.overview?.updatedAt || result.snapshot.overviewStatus !== market.overviewStatus || result.snapshot.macro?.checkedAt !== market.macro?.checkedAt || result.snapshot.macro?.status !== market.macro?.status) {
       market = result.snapshot;
       renderOverview();
+      renderMacro(market);
       renderTable();
       renderChart();
     }
     renderStatus(result.status);
+    renderDailyCheck(result.dailyCheck);
   } catch {
     renderStatus("unavailable");
   } finally {
@@ -238,7 +280,9 @@ async function checkForNewClose() {
   }
 }
 
+renderDailyCheck(initialMarket.dailyCheck);
 renderOverview();
+renderMacro(market);
 renderStatus(initialMarket.status);
 renderTable();
 renderChart();

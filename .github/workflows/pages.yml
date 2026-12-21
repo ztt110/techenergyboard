@@ -3,12 +3,15 @@ name: Update and publish market board
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/**'
   workflow_dispatch:
   schedule:
-    - cron: "15 17 * * 1-5"
-      timezone: Asia/Shanghai
-    - cron: "15 18 * * 1-5"
-      timezone: Asia/Shanghai
+    # UTC, corresponding to Beijing time 17:15 every day, including holidays.
+    - cron: '15 9 * * *'
+    # Extra checks at 18:15 and 21:23 on weekdays.
+    - cron: '15 10 * * 1-5'
+    - cron: '23 13 * * 1-5'
 
 permissions:
   contents: read
@@ -20,9 +23,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 18
     permissions:
       contents: write
       pages: read
+    outputs:
+      check_time: ${{ steps.result.outputs.check_time }}
     steps:
       - name: Check out the site
         uses: actions/checkout@v5
@@ -33,30 +39,35 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: "24"
-      - name: Refresh the closing snapshot
+          node-version: '24'
+      - name: Test date, coverage, macro parsing and IPO selection rules
+        run: npm test
+      - name: Refresh all market, economy and IPO snapshots
         run: npm run refresh
       - name: Build the site
         run: npm run build
-      - name: Save the latest verified snapshot
+      - name: Save results and actual last-check time
+        id: result
         shell: bash
         run: |
-          if ! git diff --quiet -- data/market.json; then
+          node --input-type=module -e 'import fs from "node:fs"; const report=JSON.parse(fs.readFileSync("data/update.json")); fs.appendFileSync(process.env.GITHUB_OUTPUT, "check_time="+report.checkedAt+"\n")'
+          if ! git diff --quiet -- data/market.json data/ipo.json data/update.json || [ -n "$(git status --porcelain -- data/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- data/market.json
-            git commit -m "Update market closing snapshot"
+            git add -- data/market.json data/ipo.json data/update.json
+            git commit -m "Update verified market, economy and IPO checks"
             git push origin HEAD:refs/heads/main
           fi
       - name: Upload the site
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist/
-
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
@@ -66,3 +77,16 @@ jobs:
       - name: Publish to GitHub Pages
         id: publication
         uses: actions/deploy-pages@v4
+      - name: Check out verification code
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Verify the publicly served snapshots and alert on missing modules
+        env:
+          PAGE_URL: ${{ steps.publication.outputs.page_url }}
+          CHECK_TIME: ${{ needs.build.outputs.check_time }}
+        run: node scripts/verify-publication.mjs "$PAGE_URL" "$CHECK_TIME"
