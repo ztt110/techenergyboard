@@ -27,7 +27,7 @@
     <div class="page-heading">
       <div>
         <h1>A 股市场总览</h1>
-        <p>主要指数、科技与能源板块，以及代表个股</p>
+        <p>全市场收盘概况 · 宏观经济分析 · 科技与能源重点观察</p>
       </div>
       <div class="snapshot-date">
         <time id="snapshot-date">载入收盘日期</time>
@@ -35,6 +35,7 @@
       </div>
     </div>
 
+    <aside id="daily-update" class="daily-update" aria-live="polite" hidden></aside>
     <section class="live-strip" aria-label="可更新的指数报价">
       <div class="live-strip-title">
         <strong>指数报价</strong><span>TradingView 行情</span>
@@ -46,6 +47,42 @@
 
     <section class="index-grid" id="index-cards" aria-label="A 股主要指数收盘"></section>
 
+    <section class="panel analysis-panel" aria-labelledby="market-analysis-title">
+      <div class="panel-heading"><div><h2 id="market-analysis-title">全市场收盘解读 · 小白看市场</h2><p class="subtle" id="analysis-date"></p></div><strong id="analysis-state" class="status-tag"></strong></div>
+      <div class="market-breadth-grid" aria-label="全市场涨跌及成交统计">
+        <div><span>上涨股票</span><strong id="breadth-up" class="gain">—</strong><small>只</small></div>
+        <div><span>下跌股票</span><strong id="breadth-down" class="loss">—</strong><small>只</small></div>
+        <div><span>平盘股票</span><strong id="breadth-flat">—</strong><small>只</small></div>
+        <div><span>全市场成交额</span><strong id="breadth-amount">—</strong><small>亿元</small></div>
+      </div>
+      <div class="breadth-bar" id="breadth-bar" aria-hidden="true" hidden><span id="breadth-rise"></span><span id="breadth-even"></span><span id="breadth-fall"></span></div>
+      <p class="subtle breadth-scope" id="breadth-scope"></p>
+      <div class="analysis-lead"><h3>今天整个市场怎么样？</h3><p id="analysis-explain"></p><p id="analysis-today"></p></div>
+      <div class="analysis-grid full-analysis-grid">
+        <div><h3>交易活跃程度</h3><p id="analysis-activity"></p></div>
+        <div><h3>各行业强弱与轮动</h3><p id="analysis-rotation"></p></div>
+        <div><h3>科技与能源相对表现</h3><p id="analysis-sectors"></p></div>
+        <div><h3>近 5 日指数趋势</h3><p id="analysis-trend"></p></div>
+        <div><h3>下一交易日关注什么？</h3><p id="analysis-next"></p></div>
+      </div>
+      <details class="all-industries"><summary>查看全部 31 个一级行业收盘排名</summary><p class="subtle" id="industry-coverage"></p>
+        <div class="industry-table-wrap"><table class="quote-table"><thead><tr><th>行业</th><th>涨跌幅</th><th>上涨 / 下跌</th><th>成交额（亿元）</th></tr></thead><tbody id="industry-ranking"></tbody></table></div>
+      </details>
+      <p class="analysis-note">基于同日收盘行情与全市场行业分类统计，代表个股不参与市场总评。行业表采用东方财富一级行业口径（覆盖沪深京板块，未计入停牌等无涨跌记录股票）；行情观察不构成交易建议。<a href="https://quote.eastmoney.com/center/list.html" target="_blank" rel="noopener noreferrer">全行业行情来源</a> · <a href="https://ashareapi.com/docs/endpoints/changedist/" target="_blank" rel="noopener noreferrer">涨跌分布补充来源</a></p>
+    </section>
+    <section class="panel macro-panel" id="macro-economy" aria-labelledby="macro-title">
+      <div class="panel-heading"><div><h2 id="macro-title">宏观经济与市场解读</h2><p class="subtle">从经济增长、居民消费、物价、政策和海外环境理解 A 股</p></div><strong class="status-tag" id="macro-state"></strong></div>
+      <p class="subtle macro-status" id="macro-status" role="status">正在读取经济数据</p>
+      <div class="analysis-lead"><h3>当前经济形势如何？</h3><p id="macro-lead"></p></div>
+      <div id="macro-cards" class="macro-metrics" aria-label="宏观经济关键指标"></div>
+      <div class="macro-columns" id="macro-sections"></div>
+      <article class="macro-policy" id="macro-policy" hidden><div class="panel-heading"><div><h3 id="macro-policy-title"></h3><p class="subtle" id="macro-policy-date"></p></div><div class="source-row" id="macro-policy-link"></div></div><p id="macro-policy-text"></p><p id="macro-policy-impact"></p></article>
+      <section id="daily-policy-feed" class="macro-policy" aria-labelledby="daily-policy-title">
+        <h3 id="daily-policy-title">近期经济政策动态 · 国家发展改革委</h3><p class="subtle" id="daily-policy-state"></p><div id="daily-policy-items" class="policy-feed"></div>
+      </section>
+      <div class="analysis-lead"><h3>接下来看哪些经济信号？</h3><p id="macro-watch"></p></div>
+      <p class="analysis-note">经济数据按实际统计月份或季度展示，政策与利率按公布日展示；发布频率不同，不为每日更新而改写指标。正文区分已公布数据与可能影响，不构成买卖建议。<br><span id="macro-check-detail"></span> <a href="https://www.stats.gov.cn/sj/zxfb/" target="_blank" rel="noopener noreferrer">国家统计局发布目录</a></p>
+    </section>
     <div class="dashboard-grid">
       <section class="panel market-chart-panel" id="market-chart" aria-labelledby="market-chart-title">
         <div class="panel-heading">
@@ -85,12 +122,12 @@
       <aside class="market-side" aria-label="板块走势与港股参考">
         <section class="panel market-brief">
           <div class="panel-heading">
-            <h2>板块表现</h2>
+            <h2>重点行业指数参考</h2>
             <span class="subtle" id="sector-date"></span>
           </div>
           <div id="sector-list" class="sector-list"></div>
           <div class="market-note">
-            <strong>当天怎么走</strong>
+            <strong>重点指数当日表现</strong>
             <p id="market-brief"></p>
           </div>
         </section>
@@ -107,7 +144,7 @@
     <section class="panel stock-panel" aria-labelledby="stock-panel-title">
       <div class="panel-heading">
         <div>
-          <h2 id="stock-panel-title">代表个股行情</h2>
+          <h2 id="stock-panel-title">科技与能源代表个股</h2>
           <p class="subtle" id="stock-date"></p>
         </div>
         <div class="heading-controls">
