@@ -4,6 +4,10 @@
   "private": true,
   "scripts": {
     "refresh": "node scripts/refresh-market.mjs",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "test": "node tests/check.mjs && node tests/macro.mjs && node tests/github.mjs"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
