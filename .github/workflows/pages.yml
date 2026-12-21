@@ -1,28 +1,92 @@
-name: Stage verified daily board release
+name: Update and publish market board
+
 on:
   push:
-    branches: [daily-board-v2]
-    paths: ['.github/workflows/pages.yml']
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+  workflow_dispatch:
+  schedule:
+    # UTC, corresponding to Beijing time 17:15 every day, including holidays.
+    - cron: '15 9 * * *'
+    # Extra checks at 18:15 and 21:23 on weekdays.
+    - cron: '15 10 * * 1-5'
+    - cron: '23 13 * * 1-5'
+
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
 jobs:
-  stage:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      check_time: ${{ steps.result.outputs.check_time }}
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - name: Check out the site
+        uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
         with:
           node-version: '24'
-      - name: Apply exact verified source patch
+      - name: Test date, coverage, macro parsing and IPO selection rules
+        run: npm test
+      - name: Refresh all market, economy and IPO snapshots
+        run: npm run refresh
+      - name: Build the site
+        run: npm run build
+      - name: Save results and actual last-check time
+        id: result
+        shell: bash
         run: |
-          echo 'a9b8c7f906892ce7c23902debe2f2c1c2a7d91a0b55eb5bc295a0f10c2c98227  daily-board-release.patch' | sha256sum --check
-          git apply --check daily-board-release.patch
-          git apply --index daily-board-release.patch
-          npm test
-          npm run build
-          git rm -- daily-board-release.patch
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Stage verified all-market, economic and IPO source files'
-          git push origin HEAD:refs/heads/daily-board-v2
+          node --input-type=module -e 'import fs from "node:fs"; const report=JSON.parse(fs.readFileSync("data/update.json")); fs.appendFileSync(process.env.GITHUB_OUTPUT, "check_time="+report.checkedAt+"\n")'
+          if ! git diff --quiet -- data/market.json data/ipo.json data/update.json || [ -n "$(git status --porcelain -- data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/market.json data/ipo.json data/update.json
+            git commit -m "Update verified market, economy and IPO checks"
+            git push origin HEAD:refs/heads/main
+          fi
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist/
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: publication
+        uses: actions/deploy-pages@v4
+      - name: Check out verification code
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Verify the publicly served snapshots and alert on missing modules
+        env:
+          PAGE_URL: ${{ steps.publication.outputs.page_url }}
+          CHECK_TIME: ${{ needs.build.outputs.check_time }}
+        run: node scripts/verify-publication.mjs "$PAGE_URL" "$CHECK_TIME"
