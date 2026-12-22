@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-22T12:32:51.939Z",
-    "checkedFor": "2026-12-22",
+    "checkedAt": "2026-12-22T16:42:23.553Z",
+    "checkedFor": "2026-12-23",
     "closeDate": "2026-12-22",
     "stocks": [
       {
@@ -277,16 +277,19 @@
         "quoteSource": "A股数据API"
       }
     ],
-    "candidates": [],
-    "upcoming": [
+    "candidates": [
       {
-        "name": "优邦科技",
         "code": "301639",
-        "field": "电子",
+        "name": "优邦科技",
         "listed": "2026-12-23",
-        "apply": "2026-12-10",
-        "business": "电子装联材料及配套自动化设备的研发、生产与销售"
-      },
+        "field": "电子",
+        "score": null,
+        "assessment": "待核实：需要主营业务、发行估值、同行估值及至少 5 个有效收盘日",
+        "quoteDate": null,
+        "relativePE": null
+      }
+    ],
+    "upcoming": [
       {
         "name": "羲禾科技",
         "code": "688815",
@@ -315,15 +318,15 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2026-12-22",
-    "candidateCount": 0,
+    "calendarDate": "2026-12-23",
+    "candidateCount": 1,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-22T12:32:51.939Z",
-    "checkedFor": "2026-12-22",
+    "checkedAt": "2026-12-22T16:42:23.553Z",
+    "checkedFor": "2026-12-23",
     "target": "2026-12-22",
     "calendar": {
       "year": 2026,
@@ -336,7 +339,7 @@
     "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-22T12:32:51.939Z",
+    "macroCheckedAt": "2026-12-22T16:42:23.553Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -351,13 +354,13 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-22",
+    "ipoCheckedFor": "2026-12-23",
     "ipoQuoteDate": "2026-12-22",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "已发布站点备用行情",
-      "overview": "已发布站点备用全行业行情",
+      "market": "最近已核实收盘快照",
+      "overview": "直接全行业行情源",
       "macro": "经济数据官方来源",
       "ipo": "直接新股日历和收盘行情"
     },
