@@ -1,70 +1,70 @@
 {
   "snapshot": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "dates": [
-      "2026-12-15",
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
-    "updatedAt": "2026-12-21T10:26:09.276Z",
+    "updatedAt": "2026-12-22T09:11:59.226Z",
     "breadth": null,
     "indices": [
       {
         "name": "上证指数",
         "code": "000001",
         "symbol": "SSE:000001",
-        "close": 3624.26,
-        "change": 0.12487084707741847,
+        "close": 3603.06,
+        "change": -0.584946996076452,
         "values": [
-          3627.56,
           3622.14,
           3616.04,
           3619.74,
-          3624.26
+          3624.26,
+          3603.06
         ]
       },
       {
         "name": "深证成指",
         "code": "399001",
         "symbol": "SZSE:399001",
-        "close": 10833.03,
-        "change": 1.030351921884276,
+        "close": 10621.37,
+        "change": -1.9538393228856532,
         "values": [
-          10771.87,
           10806.19,
           10813.23,
           10722.55,
-          10833.03
+          10833.03,
+          10621.37
         ]
       },
       {
         "name": "创业板指",
         "code": "399006",
         "symbol": "SZSE:399006",
-        "close": 2365.32,
-        "change": 1.1516470734137751,
+        "close": 2284.84,
+        "change": -3.402499450391494,
         "values": [
-          2329.16,
           2359.21,
           2366.47,
           2338.39,
-          2365.32
+          2365.32,
+          2284.84
         ]
       },
       {
         "name": "科创50",
         "code": "000688",
         "symbol": "SSE:000688",
-        "close": 1329.98,
-        "change": -1.0357913535233298,
+        "close": 1280.35,
+        "change": -3.731635062181393,
         "values": [
-          1343.8,
           1343.79,
           1340.12,
           1343.9,
-          1329.98
+          1329.98,
+          1280.35
         ]
       }
     ],
@@ -76,14 +76,14 @@
         "group": "科技",
         "field": "晶圆代工",
         "source": "https://cn.investing.com/equities/semiconductor-manufacturing-intl-co-historical-data",
-        "close": 117.25,
-        "change": -2.41364960466085,
+        "close": 115.85,
+        "change": -1.1940298507462699,
         "values": [
-          121.16,
           119.72,
           119.25,
           120.15,
-          117.25
+          117.25,
+          115.85
         ]
       },
       {
@@ -93,14 +93,14 @@
         "group": "科技",
         "field": "AI 芯片",
         "source": "https://cn.investing.com/equities/cambricon-technologies-corp-ltd-historical-data",
-        "close": 916.45,
-        "change": -2.5053191489361692,
+        "close": 900,
+        "change": -1.794969720115669,
         "values": [
-          986,
           949.5,
           947.04,
           940,
-          916.45
+          916.45,
+          900
         ]
       },
       {
@@ -110,14 +110,14 @@
         "group": "科技",
         "field": "光通信设备",
         "source": "https://cn.investing.com/equities/shandong-zhongji-electrical-historical-data",
-        "close": 445.58,
-        "change": -1.4203539823008926,
+        "close": 401.43,
+        "change": -9.908433951254537,
         "values": [
-          418.18,
           445,
           457.99,
           452,
-          445.58
+          445.58,
+          401.43
         ]
       },
       {
@@ -127,14 +127,14 @@
         "group": "能源",
         "field": "煤炭",
         "source": "https://cn.investing.com/equities/china-shenhua-historical-data",
-        "close": 50.15,
-        "change": -1.6473818395763895,
+        "close": 51.08,
+        "change": 1.8544366899302167,
         "values": [
-          49.91,
           50.36,
           50.2,
           50.99,
-          50.15
+          50.15,
+          51.08
         ]
       },
       {
@@ -144,14 +144,14 @@
         "group": "能源",
         "field": "油气",
         "source": "https://cn.investing.com/equities/petrochina-ss-historical-data",
-        "close": 12.29,
-        "change": -0.32441200324412334,
+        "close": 12.57,
+        "change": 2.278275020341747,
         "values": [
-          12.09,
           12.11,
           12.1,
           12.33,
-          12.29
+          12.29,
+          12.57
         ]
       },
       {
@@ -161,14 +161,14 @@
         "group": "能源",
         "field": "水电",
         "source": "https://cn.investing.com/equities/yangtze-power-historical-data",
-        "close": 30.07,
-        "change": -1.2155059132720192,
+        "close": 30.54,
+        "change": 1.5630196208846092,
         "values": [
-          30.62,
           30.67,
           30.37,
           30.44,
-          30.07
+          30.07,
+          30.54
         ]
       },
       {
@@ -178,14 +178,14 @@
         "group": "能源",
         "field": "动力电池",
         "source": "https://cn.investing.com/equities/amperex-tech-a-historical-data",
-        "close": 208.8,
-        "change": 1.7048222113979605,
+        "close": 207.76,
+        "change": -0.4980842911877503,
         "values": [
-          205.3,
           206.16,
           206.73,
           205.3,
-          208.8
+          208.8,
+          207.76
         ]
       }
     ],
@@ -194,423 +194,426 @@
         "name": "半导体",
         "note": "国证芯片",
         "source": "https://www.cnindex.com.cn/html2pdf/preview/jj_980017.pdf",
-        "close": 12795.17,
-        "change": -1.2195498543210337
+        "close": 12271.8,
+        "change": -4.090371601158882
       },
       {
         "name": "煤炭",
         "note": "中证煤炭",
         "source": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=399998",
-        "close": 2283.74,
-        "change": -0.6598779421551959
+        "close": 2295.91,
+        "change": 0.5328977904665244
       },
       {
         "name": "新能源",
         "note": "中证新能",
         "source": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=399808",
-        "close": 1789.21,
-        "change": 1.652150693414689
+        "close": 1769.38,
+        "change": -1.1083103716165166
       }
     ],
     "hongKong": [
       {
         "name": "恒生指数",
         "symbol": "HSI:HSI",
-        "close": 22214.8,
-        "change": 0.9458963294714628
+        "close": 22230.68,
+        "change": 0.07148387561446423
       },
       {
         "name": "恒生科技",
         "symbol": "HSI:HSTECH",
-        "close": 3642.78,
-        "change": 2.5343819136778967
+        "close": 3545.74,
+        "change": -2.663899549245363
       }
     ],
-    "hkDate": "2026-12-21",
+    "hkDate": "2026-12-22",
     "complete": true,
     "overview": {
-      "date": "2026-12-21",
-      "updatedAt": "2026-12-21T10:29:00.000Z",
-      "checkedFor": "2026-12-21",
+      "date": "2026-12-22",
+      "updatedAt": "2026-12-22T09:11:59.226Z",
+      "checkedFor": "2026-12-22",
       "industries": [
         {
-          "name": "计算机",
-          "code": "BK1207",
-          "change": 5.35,
-          "amount": 148923028753,
-          "up": 350,
-          "down": 9,
-          "flat": 0,
-          "source": "https://quote.eastmoney.com/bk/90.BK1207.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "传媒",
-          "code": "BK0486",
-          "change": 4.26,
-          "amount": 47619726711,
-          "up": 122,
-          "down": 7,
-          "flat": 0,
-          "source": "https://quote.eastmoney.com/bk/90.BK0486.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "国防军工",
-          "code": "BK1204",
-          "change": 3.98,
-          "amount": 38194704117,
-          "up": 134,
-          "down": 6,
+          "name": "银行",
+          "code": "BK1283",
+          "change": 1.12,
+          "amount": 29603330298,
+          "up": 38,
+          "down": 2,
           "flat": 2,
-          "source": "https://quote.eastmoney.com/bk/90.BK1204.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "通信",
-          "code": "BK1215",
-          "change": 2.74,
-          "amount": 88303600409,
-          "up": 119,
-          "down": 16,
-          "flat": 2,
-          "source": "https://quote.eastmoney.com/bk/90.BK1215.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "汽车",
-          "code": "BK1211",
-          "change": 2.66,
-          "amount": 66500820628,
-          "up": 314,
-          "down": 18,
-          "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1211.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "机械设备",
-          "code": "BK1205",
-          "change": 2.31,
-          "amount": 120652064098,
-          "up": 574,
-          "down": 54,
-          "flat": 6,
-          "source": "https://quote.eastmoney.com/bk/90.BK1205.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "医药生物",
-          "code": "BK1216",
-          "change": 2.27,
-          "amount": 84141533989,
-          "up": 446,
-          "down": 56,
-          "flat": 12,
-          "source": "https://quote.eastmoney.com/bk/90.BK1216.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "建筑装饰",
-          "code": "BK1209",
-          "change": 2.14,
-          "amount": 16500371145,
-          "up": 118,
-          "down": 19,
-          "flat": 6,
-          "source": "https://quote.eastmoney.com/bk/90.BK1209.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "家用电器",
-          "code": "BK0456",
-          "change": 2.09,
-          "amount": 28175100764,
-          "up": 85,
-          "down": 18,
-          "flat": 2,
-          "source": "https://quote.eastmoney.com/bk/90.BK0456.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "综合",
-          "code": "BK1217",
-          "change": 1.98,
-          "amount": 1412461898,
-          "up": 21,
-          "down": 0,
-          "flat": 0,
-          "source": "https://quote.eastmoney.com/bk/90.BK1217.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "电力设备",
-          "code": "BK1200",
-          "change": 1.97,
-          "amount": 85458383467,
-          "up": 376,
-          "down": 37,
-          "flat": 1,
-          "source": "https://quote.eastmoney.com/bk/90.BK1200.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "社会服务",
-          "code": "BK1214",
-          "change": 1.85,
-          "amount": 13728141428,
-          "up": 78,
-          "down": 14,
-          "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1214.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "基础化工",
-          "code": "BK1206",
-          "change": 1.81,
-          "amount": 52659219163,
-          "up": 407,
-          "down": 47,
-          "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1206.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "商贸零售",
-          "code": "BK1213",
-          "change": 1.76,
-          "amount": 14480444783,
-          "up": 97,
-          "down": 8,
-          "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1213.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "轻工制造",
-          "code": "BK1212",
-          "change": 1.75,
-          "amount": 16204369979,
-          "up": 142,
-          "down": 27,
-          "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1212.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "纺织服饰",
-          "code": "BK0436",
-          "change": 1.65,
-          "amount": 9168687748,
-          "up": 89,
-          "down": 19,
-          "flat": 1,
-          "source": "https://quote.eastmoney.com/bk/90.BK0436.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "环保",
-          "code": "BK0728",
-          "change": 1.51,
-          "amount": 10787909790,
-          "up": 113,
-          "down": 22,
-          "flat": 5,
-          "source": "https://quote.eastmoney.com/bk/90.BK0728.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "电子",
-          "code": "BK1201",
-          "change": 1.49,
-          "amount": 288188924905,
-          "up": 416,
-          "down": 101,
-          "flat": 10,
-          "source": "https://quote.eastmoney.com/bk/90.BK1201.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "非银金融",
-          "code": "BK1203",
-          "change": 1.45,
-          "amount": 20191279434,
-          "up": 74,
-          "down": 5,
-          "flat": 0,
-          "source": "https://quote.eastmoney.com/bk/90.BK1203.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "石油石化",
-          "code": "BK0464",
-          "change": 1.35,
-          "amount": 6924812933,
-          "up": 41,
-          "down": 5,
-          "flat": 2,
-          "source": "https://quote.eastmoney.com/bk/90.BK0464.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "有色金属",
-          "code": "BK0478",
-          "change": 1.14,
-          "amount": 49902087050,
-          "up": 108,
-          "down": 34,
-          "flat": 1,
-          "source": "https://quote.eastmoney.com/bk/90.BK0478.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "美容护理",
-          "code": "BK1035",
-          "change": 1.06,
-          "amount": 3229627125,
-          "up": 26,
-          "down": 7,
-          "flat": 1,
-          "source": "https://quote.eastmoney.com/bk/90.BK1035.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "房地产",
-          "code": "BK1202",
-          "change": 0.98,
-          "amount": 10479586194,
-          "up": 72,
-          "down": 24,
-          "flat": 2,
-          "source": "https://quote.eastmoney.com/bk/90.BK1202.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "建筑材料",
-          "code": "BK1208",
-          "change": 0.94,
-          "amount": 8587433428,
-          "up": 57,
-          "down": 15,
-          "flat": 5,
-          "source": "https://quote.eastmoney.com/bk/90.BK1208.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "交通运输",
-          "code": "BK1210",
-          "change": 0.8,
-          "amount": 19142810812,
-          "up": 79,
-          "down": 50,
-          "flat": 7,
-          "source": "https://quote.eastmoney.com/bk/90.BK1210.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "钢铁",
-          "code": "BK0479",
-          "change": 0.79,
-          "amount": 4683071572,
-          "up": 32,
-          "down": 8,
-          "flat": 5,
-          "source": "https://quote.eastmoney.com/bk/90.BK0479.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
-        },
-        {
-          "name": "农林牧渔",
-          "code": "BK0433",
-          "change": 0.73,
-          "amount": 18608177898,
-          "up": 87,
-          "down": 19,
-          "flat": 6,
-          "source": "https://quote.eastmoney.com/bk/90.BK0433.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
+          "source": "https://quote.eastmoney.com/bk/90.BK1283.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
         },
         {
           "name": "食品饮料",
           "code": "BK0438",
-          "change": 0.69,
-          "amount": 26542783540,
-          "up": 89,
-          "down": 40,
-          "flat": 5,
+          "change": 1.01,
+          "amount": 33827404828,
+          "up": 83,
+          "down": 47,
+          "flat": 4,
           "source": "https://quote.eastmoney.com/bk/90.BK0438.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
+          "updatedAt": "2026-12-22T07:39:57.000Z"
         },
         {
-          "name": "公用事业",
-          "code": "BK0427",
-          "change": 0.33,
-          "amount": 32669471839,
-          "up": 75,
-          "down": 58,
+          "name": "交通运输",
+          "code": "BK1210",
+          "change": -0.24,
+          "amount": 18217583248,
+          "up": 53,
+          "down": 76,
+          "flat": 7,
+          "source": "https://quote.eastmoney.com/bk/90.BK1210.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "汽车",
+          "code": "BK1211",
+          "change": -0.52,
+          "amount": 71810613925,
+          "up": 103,
+          "down": 224,
           "flat": 8,
-          "source": "https://quote.eastmoney.com/bk/90.BK0427.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
+          "source": "https://quote.eastmoney.com/bk/90.BK1211.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "农林牧渔",
+          "code": "BK0433",
+          "change": -0.56,
+          "amount": 18753251190,
+          "up": 30,
+          "down": 76,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK0433.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "石油石化",
+          "code": "BK0464",
+          "change": -0.57,
+          "amount": 7313392669,
+          "up": 14,
+          "down": 31,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK0464.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "有色金属",
+          "code": "BK0478",
+          "change": -0.72,
+          "amount": 55000154620,
+          "up": 36,
+          "down": 104,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK0478.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
         },
         {
           "name": "煤炭",
           "code": "BK0437",
-          "change": -0.29,
-          "amount": 9097235561,
-          "up": 8,
-          "down": 23,
-          "flat": 3,
+          "change": -0.77,
+          "amount": 7833899571,
+          "up": 12,
+          "down": 21,
+          "flat": 1,
           "source": "https://quote.eastmoney.com/bk/90.BK0437.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
+          "updatedAt": "2026-12-22T07:39:57.000Z"
         },
         {
-          "name": "银行",
-          "code": "BK1283",
-          "change": -0.69,
-          "amount": 27365127637,
-          "up": 7,
-          "down": 32,
+          "name": "非银金融",
+          "code": "BK1203",
+          "change": -0.9,
+          "amount": 17625358476,
+          "up": 12,
+          "down": 64,
           "flat": 3,
-          "source": "https://quote.eastmoney.com/bk/90.BK1283.html",
-          "updatedAt": "2026-12-21T07:39:57.000Z"
+          "source": "https://quote.eastmoney.com/bk/90.BK1203.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "医药生物",
+          "code": "BK1216",
+          "change": -1.16,
+          "amount": 79356771934,
+          "up": 88,
+          "down": 421,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK1216.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "基础化工",
+          "code": "BK1206",
+          "change": -1.21,
+          "amount": 53294289828,
+          "up": 85,
+          "down": 359,
+          "flat": 13,
+          "source": "https://quote.eastmoney.com/bk/90.BK1206.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "房地产",
+          "code": "BK1202",
+          "change": -1.24,
+          "amount": 13674364215,
+          "up": 22,
+          "down": 74,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1202.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "机械设备",
+          "code": "BK1205",
+          "change": -1.29,
+          "amount": 135058205155,
+          "up": 150,
+          "down": 474,
+          "flat": 10,
+          "source": "https://quote.eastmoney.com/bk/90.BK1205.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "美容护理",
+          "code": "BK1035",
+          "change": -1.3,
+          "amount": 2930318238,
+          "up": 7,
+          "down": 27,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK1035.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "钢铁",
+          "code": "BK0479",
+          "change": -1.31,
+          "amount": 4478299990,
+          "up": 9,
+          "down": 35,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK0479.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "商贸零售",
+          "code": "BK1213",
+          "change": -1.34,
+          "amount": 13294143996,
+          "up": 18,
+          "down": 87,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1213.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "纺织服饰",
+          "code": "BK0436",
+          "change": -1.39,
+          "amount": 9045658308,
+          "up": 17,
+          "down": 89,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK0436.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "公用事业",
+          "code": "BK0427",
+          "change": -1.43,
+          "amount": 26890890208,
+          "up": 24,
+          "down": 111,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK0427.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "建筑装饰",
+          "code": "BK1209",
+          "change": -1.48,
+          "amount": 15607664122,
+          "up": 28,
+          "down": 110,
+          "flat": 5,
+          "source": "https://quote.eastmoney.com/bk/90.BK1209.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "建筑材料",
+          "code": "BK1208",
+          "change": -1.49,
+          "amount": 9254046783,
+          "up": 11,
+          "down": 62,
+          "flat": 4,
+          "source": "https://quote.eastmoney.com/bk/90.BK1208.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "轻工制造",
+          "code": "BK1212",
+          "change": -1.53,
+          "amount": 14488422125,
+          "up": 30,
+          "down": 138,
+          "flat": 4,
+          "source": "https://quote.eastmoney.com/bk/90.BK1212.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "社会服务",
+          "code": "BK1214",
+          "change": -1.58,
+          "amount": 12954377890,
+          "up": 16,
+          "down": 77,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1214.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "电力设备",
+          "code": "BK1200",
+          "change": -1.61,
+          "amount": 89081456628,
+          "up": 58,
+          "down": 354,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK1200.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "国防军工",
+          "code": "BK1204",
+          "change": -1.67,
+          "amount": 29819404951,
+          "up": 20,
+          "down": 121,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK1204.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "家用电器",
+          "code": "BK0456",
+          "change": -1.71,
+          "amount": 27098027130,
+          "up": 15,
+          "down": 88,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK0456.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "环保",
+          "code": "BK0728",
+          "change": -1.82,
+          "amount": 11166019446,
+          "up": 17,
+          "down": 121,
+          "flat": 2,
+          "source": "https://quote.eastmoney.com/bk/90.BK0728.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "综合",
+          "code": "BK1217",
+          "change": -1.87,
+          "amount": 1400673298,
+          "up": 2,
+          "down": 18,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK1217.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "传媒",
+          "code": "BK0486",
+          "change": -2.17,
+          "amount": 36611727220,
+          "up": 13,
+          "down": 116,
+          "flat": 0,
+          "source": "https://quote.eastmoney.com/bk/90.BK0486.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "计算机",
+          "code": "BK1207",
+          "change": -2.85,
+          "amount": 156498541688,
+          "up": 44,
+          "down": 312,
+          "flat": 3,
+          "source": "https://quote.eastmoney.com/bk/90.BK1207.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "电子",
+          "code": "BK1201",
+          "change": -3.72,
+          "amount": 328025457743,
+          "up": 32,
+          "down": 489,
+          "flat": 6,
+          "source": "https://quote.eastmoney.com/bk/90.BK1201.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
+        },
+        {
+          "name": "通信",
+          "code": "BK1215",
+          "change": -4.44,
+          "amount": 113200214238,
+          "up": 6,
+          "down": 130,
+          "flat": 1,
+          "source": "https://quote.eastmoney.com/bk/90.BK1215.html",
+          "updatedAt": "2026-12-22T07:39:57.000Z"
         }
       ],
       "industryCount": 31,
       "expectedIndustryCount": 31,
       "industryComplete": true,
       "breadth": {
-        "up": 4756,
-        "down": 798,
-        "flat": 110,
+        "up": 1093,
+        "down": 4458,
+        "flat": 113,
         "total": 5664,
-        "amount": 1368522998798,
+        "amount": 1443213963959,
         "scope": "东方财富沪深京一级行业分类股票汇总（31类）",
         "source": "https://quote.eastmoney.com/center/list.html",
-        "date": "2026-12-21"
+        "date": "2026-12-22"
       },
       "distribution": {
-        "date": "2026-12-21",
-        "up": 4714,
-        "down": 777,
-        "flat": 92,
+        "date": "2026-12-22",
+        "up": 1081,
+        "down": 4404,
+        "flat": 98,
         "suspended": 8,
-        "limitUp": 92,
-        "limitDown": 19,
+        "limitUp": 36,
+        "limitDown": 29,
         "total": 5583,
-        "amount": 1359887000000,
-        "delta": 13244000000,
+        "amount": 1434014000000,
+        "delta": 74126000000,
         "source": "https://ashareapi.com/docs/endpoints/changedist/",
         "scope": "涨跌分布接口标注的沪深A股",
         "dateVerified": false,
         "dateNote": "当期接口未单列交易日期；收盘后取得并与同日完整行业涨跌统计交叉核对"
       },
-      "previousAmount": null,
+      "previousAmount": {
+        "date": "2026-12-21",
+        "amount": 1368522998798
+      },
       "source": "https://quote.eastmoney.com/center/list.html",
-      "provenance": "公开行情核对初始快照",
+      "provenance": "行情接口自动核对",
       "complete": true
     },
     "overviewStatus": "current",
-    "overviewCheckedFor": "2026-12-21",
+    "overviewCheckedFor": "2026-12-22",
     "macro": {
       "snapshot": {
         "verifiedAt": "2026-12-21T10:42:00Z",
@@ -696,7 +699,7 @@
         }
       },
       "status": "checked",
-      "checkedAt": "2026-12-21T15:59:47.248Z",
+      "checkedAt": "2026-12-22T12:32:51.939Z",
       "checks": {
         "stats": "已检查官方发布目录",
         "lpr": "已核对来源",
@@ -704,7 +707,7 @@
       },
       "policyFeed": {
         "status": "checked",
-        "checkedAt": "2026-12-21T15:59:47.248Z",
+        "checkedAt": "2026-12-22T12:32:51.939Z",
         "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
         "items": [
           {
@@ -747,30 +750,30 @@
     }
   },
   "status": "current",
-  "checkedFor": "2026-12-21",
+  "checkedFor": "2026-12-22",
   "overviewStatus": "current",
-  "overviewDate": "2026-12-21",
+  "overviewDate": "2026-12-22",
   "macroStatus": "checked",
-  "macroCheckedAt": "2026-12-21T15:59:47.248Z",
+  "macroCheckedAt": "2026-12-22T12:32:51.939Z",
   "ipoStatus": "current",
-  "ipoCheckedAt": "2026-12-21T14:57:41.173Z",
-  "ipoQuoteDate": "2026-12-21",
+  "ipoCheckedAt": "2026-12-22T12:32:51.939Z",
+  "ipoQuoteDate": "2026-12-22",
   "dailyCheck": {
-    "checkedAt": "2026-12-21T15:59:47.248Z",
-    "checkedFor": "2026-12-21",
-    "target": "2026-12-21",
+    "checkedAt": "2026-12-22T12:32:51.939Z",
+    "checkedFor": "2026-12-22",
+    "target": "2026-12-22",
     "calendar": {
       "year": 2026,
       "verified": true,
       "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
     },
-    "marketDate": "2026-12-21",
+    "marketDate": "2026-12-22",
     "marketStatus": "current",
-    "overviewDate": "2026-12-21",
+    "overviewDate": "2026-12-22",
     "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-21T15:59:47.248Z",
+    "macroCheckedAt": "2026-12-22T12:32:51.939Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -785,15 +788,15 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-21",
-    "ipoQuoteDate": "2026-12-21",
+    "ipoCheckedFor": "2026-12-22",
+    "ipoQuoteDate": "2026-12-22",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "最近已核实收盘快照",
-      "overview": "最近已核实全行业快照",
+      "market": "已发布站点备用行情",
+      "overview": "已发布站点备用全行业行情",
       "macro": "经济数据官方来源",
-      "ipo": "最近已核实观察记录"
+      "ipo": "直接新股日历和收盘行情"
     },
     "issues": [],
     "allOk": true
