@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-24T13:40:08.296Z",
-    "checkedFor": "2026-12-24",
+    "checkedAt": "2026-12-24T16:26:10.343Z",
+    "checkedFor": "2026-12-25",
     "closeDate": "2026-12-24",
     "stocks": [
       {
@@ -114,7 +114,7 @@
         "industryPE": null,
         "businessVerified": true,
         "relativePE": null,
-        "quoteSource": "A股数据API"
+        "quoteSource": "东方财富日线"
       },
       {
         "name": "傲拓科技",
@@ -197,14 +197,14 @@
         ],
         "quoteDate": "2026-12-24",
         "quoteOk": true,
-        "score": 84,
-        "assessment": "观察优先级 84/100；行业相关，估值约为发行时同行的 1.15 倍（按发行盈利口径试算）",
+        "score": 83,
+        "assessment": "观察优先级 83/100；行业相关，估值约为发行时同行的 1.15 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 24.03,
         "industryPE": 52.24,
         "businessVerified": true,
         "relativePE": 1.15,
-        "quoteSource": "A股数据API"
+        "quoteSource": "东方财富日线"
       },
       {
         "name": "猎奇智能",
@@ -286,10 +286,20 @@
         "industryPE": 36.46,
         "businessVerified": true,
         "relativePE": 4.2,
-        "quoteSource": "A股数据API"
+        "quoteSource": "东方财富日线"
       }
     ],
     "candidates": [
+      {
+        "code": "688815",
+        "name": "羲禾科技",
+        "listed": "2026-12-25",
+        "field": "软件",
+        "score": null,
+        "assessment": "待核实：需要主营业务、发行估值、同行估值及至少 5 个有效收盘日",
+        "quoteDate": null,
+        "relativePE": null
+      },
       {
         "code": "301639",
         "name": "优邦科技",
@@ -302,14 +312,6 @@
       }
     ],
     "upcoming": [
-      {
-        "name": "羲禾科技",
-        "code": "688815",
-        "field": "软件",
-        "listed": "2026-12-25",
-        "apply": "2026-12-16",
-        "business": "硅光集成技术的研发及商业化"
-      },
       {
         "name": "宇隆科技",
         "code": "301698",
@@ -330,15 +332,15 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2026-12-24",
-    "candidateCount": 1,
+    "calendarDate": "2026-12-25",
+    "candidateCount": 2,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-24T13:40:08.296Z",
-    "checkedFor": "2026-12-24",
+    "checkedAt": "2026-12-24T16:26:10.343Z",
+    "checkedFor": "2026-12-25",
     "target": "2026-12-24",
     "calendar": {
       "year": 2026,
@@ -347,11 +349,11 @@
     },
     "marketDate": "2026-12-24",
     "marketStatus": "current",
-    "overviewDate": "2026-12-23",
-    "overviewStatus": "waiting",
+    "overviewDate": "2026-12-24",
+    "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-24T13:40:08.296Z",
+    "macroCheckedAt": "2026-12-24T16:26:10.343Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -366,19 +368,17 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-24",
+    "ipoCheckedFor": "2026-12-25",
     "ipoQuoteDate": "2026-12-24",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "直接行情源",
-      "overview": "最近已核实全行业快照",
+      "market": "最近已核实收盘快照",
+      "overview": "直接全行业行情源",
       "macro": "经济数据官方来源",
       "ipo": "直接新股日历和收盘行情"
     },
-    "issues": [
-      "全市场：未取得目标日完整31行业，未使用样本估计"
-    ],
-    "allOk": false
+    "issues": [],
+    "allOk": true
   }
 }
