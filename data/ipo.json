@@ -1,8 +1,8 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-23T16:32:25.383Z",
+    "checkedAt": "2026-12-24T13:40:08.296Z",
     "checkedFor": "2026-12-24",
-    "closeDate": "2026-12-23",
+    "closeDate": "2026-12-24",
     "stocks": [
       {
         "name": "华晟智能",
@@ -34,7 +34,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "values": [
           39.1,
@@ -59,7 +60,8 @@
           24.6,
           24.78,
           24.59,
-          24.15
+          24.15,
+          25.52
         ],
         "business": "给轮胎、锂电池等工厂做自动化仓库。设备搬货、存货，软件负责记录货物放在哪里。",
         "trend": "首日收于 39.10 元，随后回落。最近五个收盘价在 24.68 至 25.62 元之间，围绕 25 元波动。",
@@ -103,7 +105,7 @@
             "https://quote.eastmoney.com/bj920067.html"
           ]
         ],
-        "quoteDate": "2026-12-23",
+        "quoteDate": "2026-12-24",
         "quoteOk": true,
         "score": null,
         "assessment": "待核实：需要主营业务、发行估值、同行估值及至少 5 个有效收盘日",
@@ -112,7 +114,7 @@
         "industryPE": null,
         "businessVerified": true,
         "relativePE": null,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       },
       {
         "name": "傲拓科技",
@@ -137,7 +139,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "values": [
           73.47,
@@ -155,7 +158,8 @@
           47.49,
           49.54,
           47.78,
-          45.85
+          45.85,
+          45.52
         ],
         "business": "给水电站和工厂卖控制器。控制器可以根据传感器读数，让机器按设定步骤启动、停止或调节。",
         "trend": "首日收于 73.47 元，随后回落。12 月 9 日收于 50.31 元，之后连续两天小幅回升。",
@@ -191,16 +195,16 @@
             "https://quote.eastmoney.com/sh688845.html"
           ]
         ],
-        "quoteDate": "2026-12-23",
+        "quoteDate": "2026-12-24",
         "quoteOk": true,
         "score": 84,
-        "assessment": "观察优先级 84/100；行业相关，估值约为发行时同行的 1.16 倍（按发行盈利口径试算）",
+        "assessment": "观察优先级 84/100；行业相关，估值约为发行时同行的 1.15 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 24.03,
         "industryPE": 52.24,
         "businessVerified": true,
-        "relativePE": 1.16,
-        "quoteSource": "东方财富日线"
+        "relativePE": 1.15,
+        "quoteSource": "A股数据API"
       },
       {
         "name": "猎奇智能",
@@ -221,7 +225,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "values": [
           461,
@@ -235,7 +240,8 @@
           520,
           536.54,
           477.22,
-          481.5
+          481.5,
+          476.64
         ],
         "business": "卖组装光模块的设备。光模块让数据沿光纤快速传输，常用在数据中心内的设备之间。",
         "trend": "上市以来的四个收盘价在 440.25 至 468.61 元之间。12 月 11 日收盘接近首日收盘价。",
@@ -271,16 +277,16 @@
             "https://quote.eastmoney.com/sz301661.html"
           ]
         ],
-        "quoteDate": "2026-12-23",
+        "quoteDate": "2026-12-24",
         "quoteOk": true,
         "score": 40,
-        "assessment": "观察优先级 40/100；行业相关，估值约为发行时同行的 4.24 倍（按发行盈利口径试算）",
+        "assessment": "观察优先级 40/100；行业相关，估值约为发行时同行的 4.20 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 31.3,
         "industryPE": 36.46,
         "businessVerified": true,
-        "relativePE": 4.24,
-        "quoteSource": "东方财富日线"
+        "relativePE": 4.2,
+        "quoteSource": "A股数据API"
       }
     ],
     "candidates": [
@@ -291,7 +297,7 @@
         "field": "电子",
         "score": null,
         "assessment": "待核实：需要主营业务、发行估值、同行估值及至少 5 个有效收盘日",
-        "quoteDate": null,
+        "quoteDate": "2026-12-24",
         "relativePE": null
       }
     ],
@@ -331,21 +337,21 @@
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-23T19:38:02.633Z",
+    "checkedAt": "2026-12-24T13:40:08.296Z",
     "checkedFor": "2026-12-24",
-    "target": "2026-12-23",
+    "target": "2026-12-24",
     "calendar": {
       "year": 2026,
       "verified": true,
       "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
     },
-    "marketDate": "2026-12-23",
+    "marketDate": "2026-12-24",
     "marketStatus": "current",
     "overviewDate": "2026-12-23",
-    "overviewStatus": "current",
+    "overviewStatus": "waiting",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-23T19:38:02.633Z",
+    "macroCheckedAt": "2026-12-24T13:40:08.296Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -361,16 +367,18 @@
     "policyCount": 5,
     "ipoStatus": "current",
     "ipoCheckedFor": "2026-12-24",
-    "ipoQuoteDate": "2026-12-23",
+    "ipoQuoteDate": "2026-12-24",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "最近已核实收盘快照",
-      "overview": "直接全行业行情源",
+      "market": "直接行情源",
+      "overview": "最近已核实全行业快照",
       "macro": "经济数据官方来源",
-      "ipo": "最近已核实观察记录"
+      "ipo": "直接新股日历和收盘行情"
     },
-    "issues": [],
-    "allOk": true
+    "issues": [
+      "全市场：未取得目标日完整31行业，未使用样本估计"
+    ],
+    "allOk": false
   }
 }
