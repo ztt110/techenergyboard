@@ -684,7 +684,7 @@
         }
       },
       "status": "checked",
-      "checkedAt": "2026-12-24T16:26:10.343Z",
+      "checkedAt": "2026-12-24T17:18:26.239Z",
       "checks": {
         "stats": "已检查官方发布目录",
         "lpr": "已核对来源",
@@ -692,7 +692,7 @@
       },
       "policyFeed": {
         "status": "checked",
-        "checkedAt": "2026-12-24T16:26:10.343Z",
+        "checkedAt": "2026-12-24T17:18:26.239Z",
         "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
         "items": [
           {
@@ -739,12 +739,12 @@
   "overviewStatus": "current",
   "overviewDate": "2026-12-24",
   "macroStatus": "checked",
-  "macroCheckedAt": "2026-12-24T16:26:10.343Z",
+  "macroCheckedAt": "2026-12-24T17:18:26.239Z",
   "ipoStatus": "current",
   "ipoCheckedAt": "2026-12-24T16:26:10.343Z",
   "ipoQuoteDate": "2026-12-24",
   "dailyCheck": {
-    "checkedAt": "2026-12-24T16:26:10.343Z",
+    "checkedAt": "2026-12-24T17:18:26.239Z",
     "checkedFor": "2026-12-25",
     "target": "2026-12-24",
     "calendar": {
@@ -758,7 +758,7 @@
     "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-24T16:26:10.343Z",
+    "macroCheckedAt": "2026-12-24T17:18:26.239Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -781,7 +781,7 @@
       "market": "最近已核实收盘快照",
       "overview": "直接全行业行情源",
       "macro": "经济数据官方来源",
-      "ipo": "直接新股日历和收盘行情"
+      "ipo": "最近已核实观察记录"
     },
     "issues": [],
     "allOk": true
