@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-25T13:40:28.366Z",
-    "checkedFor": "2026-12-25",
+    "checkedAt": "2026-12-25T16:30:52.735Z",
+    "checkedFor": "2026-12-26",
     "closeDate": "2026-12-25",
     "stocks": [
       {
@@ -116,7 +116,7 @@
         "industryPE": null,
         "businessVerified": true,
         "relativePE": null,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       },
       {
         "name": "傲拓科技",
@@ -208,7 +208,7 @@
         "industryPE": 52.24,
         "businessVerified": true,
         "relativePE": 1.07,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       },
       {
         "name": "猎奇智能",
@@ -292,7 +292,7 @@
         "industryPE": 36.46,
         "businessVerified": true,
         "relativePE": 3.81,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       }
     ],
     "candidates": [
@@ -338,15 +338,15 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2026-12-25",
+    "calendarDate": "2026-12-26",
     "candidateCount": 2,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-25T13:40:28.366Z",
-    "checkedFor": "2026-12-25",
+    "checkedAt": "2026-12-25T16:30:52.735Z",
+    "checkedFor": "2026-12-26",
     "target": "2026-12-25",
     "calendar": {
       "year": 2026,
@@ -359,7 +359,7 @@
     "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-25T13:40:28.366Z",
+    "macroCheckedAt": "2026-12-25T16:30:52.735Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -374,12 +374,12 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-25",
+    "ipoCheckedFor": "2026-12-26",
     "ipoQuoteDate": "2026-12-25",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "直接行情源",
+      "market": "最近已核实收盘快照",
       "overview": "直接全行业行情源",
       "macro": "经济数据官方来源",
       "ipo": "直接新股日历和收盘行情"
