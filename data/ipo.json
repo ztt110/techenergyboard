@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-25T16:30:52.735Z",
-    "checkedFor": "2026-12-26",
+    "checkedAt": "2026-12-27T13:40:54.482Z",
+    "checkedFor": "2026-12-27",
     "closeDate": "2026-12-25",
     "stocks": [
       {
@@ -201,8 +201,8 @@
         ],
         "quoteDate": "2026-12-25",
         "quoteOk": true,
-        "score": 86,
-        "assessment": "观察优先级 86/100；行业相关，估值约为发行时同行的 1.07 倍（按发行盈利口径试算）",
+        "score": 85,
+        "assessment": "观察优先级 85/100；行业相关，估值约为发行时同行的 1.07 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 24.03,
         "industryPE": 52.24,
@@ -285,8 +285,8 @@
         ],
         "quoteDate": "2026-12-25",
         "quoteOk": true,
-        "score": 43,
-        "assessment": "观察优先级 43/100；行业相关，估值约为发行时同行的 3.81 倍（按发行盈利口径试算）",
+        "score": 42,
+        "assessment": "观察优先级 42/100；行业相关，估值约为发行时同行的 3.81 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 31.3,
         "industryPE": 36.46,
@@ -338,15 +338,15 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2026-12-26",
+    "calendarDate": "2026-12-27",
     "candidateCount": 2,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-26T15:39:46.814Z",
-    "checkedFor": "2026-12-26",
+    "checkedAt": "2026-12-27T13:40:54.482Z",
+    "checkedFor": "2026-12-27",
     "target": "2026-12-25",
     "calendar": {
       "year": 2026,
@@ -359,7 +359,7 @@
     "overviewStatus": "current",
     "industryCount": 31,
     "macroStatus": "checked",
-    "macroCheckedAt": "2026-12-26T15:39:46.814Z",
+    "macroCheckedAt": "2026-12-27T13:40:54.482Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
       "pmi": "2026-11-30",
@@ -374,7 +374,7 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-26",
+    "ipoCheckedFor": "2026-12-27",
     "ipoQuoteDate": "2026-12-25",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
@@ -382,7 +382,7 @@
       "market": "最近已核实收盘快照",
       "overview": "直接全行业行情源",
       "macro": "经济数据官方来源",
-      "ipo": "最近已核实观察记录"
+      "ipo": "直接新股日历和收盘行情"
     },
     "issues": [],
     "allOk": true
