@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-29T20:49:50.998Z",
+  "checkedAt": "2026-12-30T13:40:06.139Z",
   "checkedFor": "2026-12-30",
-  "target": "2026-12-29",
+  "target": "2026-12-30",
   "calendar": {
     "year": 2026,
     "verified": true,
     "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
   },
-  "marketDate": "2026-12-29",
+  "marketDate": "2026-12-30",
   "marketStatus": "current",
-  "overviewDate": "2026-12-29",
+  "overviewDate": "2026-12-30",
   "overviewStatus": "current",
   "industryCount": 31,
   "macroStatus": "checked",
@@ -29,14 +29,14 @@
   "policyCount": 5,
   "ipoStatus": "current",
   "ipoCheckedFor": "2026-12-30",
-  "ipoQuoteDate": "2026-12-29",
+  "ipoQuoteDate": "2026-12-30",
   "ipoQuoteCount": 3,
   "ipoWatchCount": 3,
   "paths": {
-    "market": "最近已核实收盘快照",
-    "overview": "直接全行业行情源",
+    "market": "已发布站点备用行情",
+    "overview": "已发布站点备用全行业行情",
     "macro": "经济数据官方来源",
-    "ipo": "最近已核实观察记录"
+    "ipo": "直接新股日历和收盘行情"
   },
   "issues": [],
   "allOk": true
