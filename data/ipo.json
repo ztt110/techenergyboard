@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-31T13:40:06.531Z",
-    "checkedFor": "2026-12-31",
+    "checkedAt": "2026-12-31T17:08:01.804Z",
+    "checkedFor": "2027-01-01",
     "closeDate": "2026-12-31",
     "stocks": [
       {
@@ -124,7 +124,7 @@
         "industryPE": null,
         "businessVerified": true,
         "relativePE": null,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       },
       {
         "name": "傲拓科技",
@@ -217,14 +217,14 @@
         ],
         "quoteDate": "2026-12-31",
         "quoteOk": true,
-        "score": 81,
-        "assessment": "观察优先级 81/100；行业相关，估值约为发行时同行的 1.14 倍（按发行盈利口径试算）",
+        "score": 80,
+        "assessment": "观察优先级 80/100；行业相关，估值约为发行时同行的 1.14 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 24.03,
         "industryPE": 52.24,
         "businessVerified": true,
         "relativePE": 1.14,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       },
       {
         "name": "猎奇智能",
@@ -309,14 +309,14 @@
         ],
         "quoteDate": "2026-12-31",
         "quoteOk": true,
-        "score": 40,
-        "assessment": "观察优先级 40/100；行业相关，估值约为发行时同行的 3.85 倍（按发行盈利口径试算）",
+        "score": 39,
+        "assessment": "观察优先级 39/100；行业相关，估值约为发行时同行的 3.85 倍（按发行盈利口径试算）",
         "thematic": true,
         "issuePE": 31.3,
         "industryPE": 36.46,
         "businessVerified": true,
         "relativePE": 3.85,
-        "quoteSource": "东方财富日线"
+        "quoteSource": "A股数据API"
       }
     ],
     "candidates": [
@@ -382,18 +382,18 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2026-12-31",
+    "calendarDate": "2027-01-01",
     "candidateCount": 4,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2026-12-31T13:40:06.531Z",
-    "checkedFor": "2026-12-31",
+    "checkedAt": "2026-12-31T17:08:01.804Z",
+    "checkedFor": "2027-01-01",
     "target": "2026-12-31",
     "calendar": {
-      "year": 2026,
+      "year": 2027,
       "verified": true,
       "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
     },
@@ -402,7 +402,7 @@
     "overviewDate": "2026-12-31",
     "overviewStatus": "current",
     "industryCount": 31,
-    "macroStatus": "checked",
+    "macroStatus": "partial",
     "macroCheckedAt": "2026-12-31T13:40:06.531Z",
     "macroReleaseDates": {
       "activity": "2026-12-15",
@@ -418,17 +418,19 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2026-12-31",
+    "ipoCheckedFor": "2027-01-01",
     "ipoQuoteDate": "2026-12-31",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
     "paths": {
-      "market": "直接行情源",
-      "overview": "直接全行业行情源",
+      "market": "已发布站点备用行情",
+      "overview": "已发布站点备用全行业行情",
       "macro": "经济数据官方来源",
       "ipo": "直接新股日历和收盘行情"
     },
-    "issues": [],
-    "allOk": true
+    "issues": [
+      "宏观经济：至少一个指标或政策来源未通过本次核查，保留上次有效数据"
+    ],
+    "allOk": false
   }
 }
