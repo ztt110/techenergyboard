@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "checkedAt": "2026-12-31T17:08:01.804Z",
-    "checkedFor": "2027-01-01",
+    "checkedAt": "2027-01-01T17:19:23.714Z",
+    "checkedFor": "2027-01-02",
     "closeDate": "2026-12-31",
     "stocks": [
       {
@@ -325,8 +325,8 @@
         "name": "优邦科技",
         "listed": "2026-12-23",
         "field": "电子",
-        "score": 96,
-        "assessment": "观察优先级 96/100；行业相关，估值约为发行时同行的 1.00 倍（按发行盈利口径试算）",
+        "score": 95,
+        "assessment": "观察优先级 95/100；行业相关，估值约为发行时同行的 1.00 倍（按发行盈利口径试算）",
         "quoteDate": "2026-12-31",
         "relativePE": 1
       },
@@ -335,8 +335,8 @@
         "name": "羲禾科技",
         "listed": "2026-12-25",
         "field": "软件",
-        "score": 52,
-        "assessment": "观察优先级 52/100；行业相关，估值约为发行时同行的 3.44 倍（按发行盈利口径试算）",
+        "score": 51,
+        "assessment": "观察优先级 51/100；行业相关，估值约为发行时同行的 3.44 倍（按发行盈利口径试算）",
         "quoteDate": "2026-12-31",
         "relativePE": 3.44
       },
@@ -382,15 +382,15 @@
     "changes": [],
     "history": [],
     "calendarOk": true,
-    "calendarDate": "2027-01-01",
+    "calendarDate": "2027-01-02",
     "candidateCount": 4,
     "quoteOkCount": 3,
     "result": "已检查新股日历；现有案例的估值或收盘数据不齐，暂不能公平比较，保留原名单。"
   },
   "status": "current",
   "dailyCheck": {
-    "checkedAt": "2027-01-01T13:41:41.796Z",
-    "checkedFor": "2027-01-01",
+    "checkedAt": "2027-01-01T17:19:23.714Z",
+    "checkedFor": "2027-01-02",
     "target": "2026-12-31",
     "calendar": {
       "year": 2027,
@@ -418,7 +418,7 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2027-01-01",
+    "ipoCheckedFor": "2027-01-02",
     "ipoQuoteDate": "2026-12-31",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
@@ -426,7 +426,7 @@
       "market": "已发布站点备用行情",
       "overview": "已发布站点备用全行业行情",
       "macro": "经济数据官方来源",
-      "ipo": "最近已核实观察记录"
+      "ipo": "直接新股日历和收盘行情"
     },
     "issues": [
       "宏观经济：至少一个指标或政策来源未通过本次核查，保留上次有效数据"

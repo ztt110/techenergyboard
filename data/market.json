@@ -8,7 +8,7 @@
       "2026-12-30",
       "2026-12-31"
     ],
-    "updatedAt": "2027-01-01T13:41:52.561Z",
+    "updatedAt": "2027-01-01T17:19:31.531Z",
     "breadth": null,
     "indices": [
       {
@@ -692,7 +692,7 @@
       },
       "policyFeed": {
         "status": "checked",
-        "checkedAt": "2027-01-01T13:41:41.796Z",
+        "checkedAt": "2027-01-01T17:19:23.714Z",
         "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
         "items": [
           {
@@ -741,11 +741,11 @@
   "macroStatus": "partial",
   "macroCheckedAt": "2026-12-31T13:40:06.531Z",
   "ipoStatus": "current",
-  "ipoCheckedAt": "2026-12-31T17:08:01.804Z",
+  "ipoCheckedAt": "2027-01-01T17:19:23.714Z",
   "ipoQuoteDate": "2026-12-31",
   "dailyCheck": {
-    "checkedAt": "2027-01-01T13:41:41.796Z",
-    "checkedFor": "2027-01-01",
+    "checkedAt": "2027-01-01T17:19:23.714Z",
+    "checkedFor": "2027-01-02",
     "target": "2026-12-31",
     "calendar": {
       "year": 2027,
@@ -773,7 +773,7 @@
     "policyStatus": "checked",
     "policyCount": 5,
     "ipoStatus": "current",
-    "ipoCheckedFor": "2027-01-01",
+    "ipoCheckedFor": "2027-01-02",
     "ipoQuoteDate": "2026-12-31",
     "ipoQuoteCount": 3,
     "ipoWatchCount": 3,
@@ -781,7 +781,7 @@
       "market": "已发布站点备用行情",
       "overview": "已发布站点备用全行业行情",
       "macro": "经济数据官方来源",
-      "ipo": "最近已核实观察记录"
+      "ipo": "直接新股日历和收盘行情"
     },
     "issues": [
       "宏观经济：至少一个指标或政策来源未通过本次核查，保留上次有效数据"
