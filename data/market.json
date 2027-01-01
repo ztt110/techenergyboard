@@ -692,7 +692,7 @@
       },
       "policyFeed": {
         "status": "checked",
-        "checkedAt": "2027-01-01T18:16:53.805Z",
+        "checkedAt": "2027-01-01T20:54:10.481Z",
         "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
         "items": [
           {
@@ -744,7 +744,7 @@
   "ipoCheckedAt": "2027-01-01T17:19:23.714Z",
   "ipoQuoteDate": "2026-12-31",
   "dailyCheck": {
-    "checkedAt": "2027-01-01T18:16:53.805Z",
+    "checkedAt": "2027-01-01T20:54:10.481Z",
     "checkedFor": "2027-01-02",
     "target": "2026-12-31",
     "calendar": {
