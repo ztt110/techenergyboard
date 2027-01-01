@@ -8,7 +8,7 @@
       "2026-12-30",
       "2026-12-31"
     ],
-    "updatedAt": "2026-12-31T09:13:42.808Z",
+    "updatedAt": "2027-01-01T13:41:52.561Z",
     "breadth": null,
     "indices": [
       {
@@ -692,7 +692,7 @@
       },
       "policyFeed": {
         "status": "checked",
-        "checkedAt": "2026-12-31T20:35:29.839Z",
+        "checkedAt": "2027-01-01T13:41:41.796Z",
         "source": "https://www.ndrc.gov.cn/xwdt/xwfb/",
         "items": [
           {
@@ -744,12 +744,12 @@
   "ipoCheckedAt": "2026-12-31T17:08:01.804Z",
   "ipoQuoteDate": "2026-12-31",
   "dailyCheck": {
-    "checkedAt": "2026-12-31T20:35:29.839Z",
+    "checkedAt": "2027-01-01T13:41:41.796Z",
     "checkedFor": "2027-01-01",
     "target": "2026-12-31",
     "calendar": {
       "year": 2027,
-      "verified": false,
+      "verified": true,
       "source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
     },
     "marketDate": "2026-12-31",
